@@ -71,13 +71,22 @@ Kapibara należy do zespołu. Była w Krakowie i we Wrocławiu, wystąpiła w je
 ## DDDS
 
 <p align="center">
+<picture>
+  <source srcset="assets/ddds/post.avif" type="image/avif">
+  <img src="assets/ddds/post.webp" width="804" alt="Model 3D planowanego punktu nasłuchowego DDDS na zamglonej łące: statyw, skrzynka, panel słoneczny i cztery mikrofony na ramionach. Obok przelatuje dron">
+</picture>
+</p>
+
+<sub>3d_model.avi: punkt nasłuchowy, który dopiero planujemy, jeszcze go nie zbudowaliśmy. Projekt 3D punktu na EDTH w Warszawie przygotowała w czerwcu 2026 Kateryna Zinchuk. Model na tym filmie powstał w Blenderze w grudniu 2026 na podstawie rysunku technicznego Ihora Paukova z kwietnia 2026.</sub>
+
+<p align="center">
 <img src="assets/ddds/sound.webp" width="400" alt="Kraków: spektrogram dźwięku na żywo na laptopie">
 <img src="assets/ddds/map.webp" width="400" alt="Kraków: symulacja mapy DDDS na laptopie, drony na niej są zmyślone">
 </p>
 
 <sub>spectrogram.avi: spektrogram dźwięku na żywo. simulation.avi: symulacja mapy, drony na niej są zmyślone.</sub>
 
-DDDS, czyli <!-- repo:ddds -->Distributed Drone Detection System<!-- /repo -->, nasłuchuje małych dronów, które latają nisko. Na żywo pokazaliśmy ten system na laptopie z 4 do 8 zewnętrznymi mikrofonami: sieć neuronowa odróżnia dźwięk drona od wiatru, samochodu i agregatu, system podaje kierunek, a wynik widać na ekranie, na radarze i na mapie. Tanie węzły, które łączą się ze sobą bez internetu, są dopiero w planach.
+DDDS, czyli <!-- repo:ddds -->Distributed Drone Detection System<!-- /repo -->, nasłuchuje małych dronów, które latają nisko. Na żywo pokazaliśmy ten system na laptopie z 4 do 8 zewnętrznymi mikrofonami: sieć neuronowa odróżnia dźwięk drona od wiatru, samochodu i agregatu, system podaje kierunek, a wynik widać na ekranie, na radarze i na mapie. Tanie punkty nasłuchowe, które łączą się ze sobą bez internetu, są dopiero w planach.
 
 Kod nie jest publiczny, bo to moja własna praca i zachowuję ją dla produktu. Zespół tworzymy we dwóch z Dmytrem Verhelesem. Szukamy ludzi do dźwięku i sieci neuronowych, do płytek drukowanych, do C, C++ i oprogramowania układowego, a także inwestorów: [mail@kropyva.com](mailto:mail@kropyva.com).
 

@@ -71,13 +71,22 @@ The capybara belongs to the team. It was in Kraków and in Wrocław, attended on
 ## DDDS
 
 <p align="center">
+<picture>
+  <source srcset="assets/ddds/post.avif" type="image/avif">
+  <img src="assets/ddds/post.webp" width="804" alt="3D model of the planned DDDS post in a foggy field: a tripod, a box, a solar panel and four microphones on arms. A drone flies past">
+</picture>
+</p>
+
+<sub>3d_model.avi: a listening post that is planned and not built yet. Kateryna Zinchuk made the 3D design of the post for EDTH in Warsaw in June 2026. The model in this film was made in Blender in December 2026, after the blueprint by Ihor Paukov from April 2026.</sub>
+
+<p align="center">
 <img src="assets/ddds/sound.webp" width="400" alt="Kraków: a live spectrogram of the sound on a laptop">
 <img src="assets/ddds/map.webp" width="400" alt="Kraków: a simulation of the DDDS map on a laptop, the drones on it are invented">
 </p>
 
 <sub>spectrogram.avi: a live spectrogram of the sound. simulation.avi: a simulation of the map, the drones on it are invented.</sub>
 
-DDDS, the <!-- repo:ddds -->Distributed Drone Detection System<!-- /repo -->, listens for small drones that fly low. Shown live so far, on a laptop with 4 to 8 external microphones: a neural network tells the sound of a drone from the wind, a car or a generator, the system gives the direction, and the result is shown on the screen, on a radar and on a map. Cheap nodes that talk to each other without the internet are planned, not built.
+DDDS, the <!-- repo:ddds -->Distributed Drone Detection System<!-- /repo -->, listens for small drones that fly low. Shown live so far, on a laptop with 4 to 8 external microphones: a neural network tells the sound of a drone from the wind, a car or a generator, the system gives the direction, and the result is shown on the screen, on a radar and on a map. Cheap listening posts that talk to each other without the internet are planned, not built.
 
 The code is not public: this is my own development and I keep it for the product. The team is Dmytro Verheles and me. We look for people for sound and neural networks, for circuit boards, for C, C++ and firmware, and for investors: [mail@kropyva.com](mailto:mail@kropyva.com).
 
