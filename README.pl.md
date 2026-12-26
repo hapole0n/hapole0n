@@ -1,20 +1,135 @@
 [English](README.md) | Polski
 
-<a href="https://hapole0n.github.io"><img src="assets/profil.gif" width="100%" alt="Pulpit z 1995 roku: Oleh Kropyva, lista hackathonów i film z ramieniem robota"></a>
+<a href="https://hapole0n.github.io">
+<picture>
+  <source srcset="assets/header.avif" type="image/avif">
+  <img src="assets/header.webp" width="840" alt="Pulpit z 1995 roku. Kursor otwiera po kolei filmy z projektów i hackathonów, obok strona z nazwiskiem Oleh Kropyva i zdjęcie z tego samego wydarzenia.">
+</picture>
+</a>
 
-Buduję sprzęt, roboty i oprogramowanie, które nimi steruje. Studiuję na studiach magisterskich na Politechnice Lubelskiej, a wcześniej przez trzy lata naprawiałem elektronikę samochodową w warsztacie. W 2026 roku byłem na dziewięciu hackathonach, najczęściej jako lider zespołu.
+Buduję sprzęt, roboty i oprogramowanie, które nimi steruje. Studiuję na studiach magisterskich na Politechnice Lubelskiej i prowadzę koło naukowe PRIvE. Przez cztery lata naprawiałem też elektronikę samochodową. W 2026 roku byłem na dziewięciu hackathonach i założyłem DDDS, system, który znajduje małe drony po dźwięku.
 
-**[hapole0n.github.io](https://hapole0n.github.io)** to ten sam pulpit, tylko że działa. Wpisz sekret i zobacz, jak atak przez pobór mocy go odczytuje, posteruj silnikiem, poszukaj drona czterema mikrofonami, porusz ramieniem robota.
+Pulpit u góry to film. Ten na stronie **[hapole0n.github.io](https://hapole0n.github.io)** działa: można wpisać sekret i patrzeć, jak atak odczytuje go z poboru prądu, sterować silnikiem, szukać drona czterema mikrofonami i ruszać ramieniem robota.
 
-## Zacznij tutaj
+## Na początek
+
+<!-- cards:start -->
+<p align="center">
+<img src="assets/cards/bcm-can-stand.pl.webp" width="400" alt="Stanowisko BCM: przełączniki stanowiska, potem ramka CAN na oscyloskopie">
+<img src="assets/cards/aes128-power-attack.pl.webp" width="400" alt="Atak na AES: 256 prób dla jednego bajtu klucza, właściwa się wyróżnia">
+<a href="https://github.com/hapole0n/bus-lock"><img src="assets/cards/bus-lock.pl.webp" width="400" alt="Bus Lock: sygnały na oscyloskopie i cztery zamki, które otwierają się po kolei"></a>
+<a href="https://github.com/hapole0n/npz-zmiany-skorne"><img src="assets/cards/npz-zmiany-skorne.pl.webp" width="400" alt="Zmiany skórne: granice między pięcioma klasami przesuwają się z każdą nową cechą"></a>
+<a href="https://github.com/hapole0n/trashdrop"><img src="assets/cards/trashdrop.pl.webp" width="400" alt="TrashDrop: dłoń widziana przez okulary, potem dwa ramiona robota"></a>
+<img src="assets/cards/ddds.pl.webp" width="400" alt="DDDS: radar na laptopie zmienia kolor z niebieskiego na różowy, gdy słychać drona">
+</p>
+<!-- cards:end -->
+
+Moja praca inżynierska to <!-- repo:bcm-can-stand -->stanowisko BCM<!-- /repo -->: moduł sterujący nadwoziem z Opla Astry J, jego lampy, przełączniki i dwie magistrale CAN na jednej płycie. Najtrudniej było obudzić moduł bez samochodu. Stanowisko stoi teraz na uczelni i uczą się na nim studenci.
+
+W projekcie <!-- repo:aes128-power-attack -->atak na AES<!-- /repo --> punktem wyjścia jest układ szyfrujący w Verilogu. Z symulacji jego poboru prądu da się obliczyć tajny klucz. Drugi układ, z maskowaniem, ma właśnie temu zapobiec.
+
+## Hackathony w 2026 roku
+
+| Miejsce | Wydarzenie | Miasto | Data | Co zrobiliśmy | Zespół |
+|---|---|---|---|---|---|
+| **2.** z 16 | Detect and Defend | Rzeszów | 6-8.03 | <!-- repo:ddds -->DDDS<!-- /repo -->, mikrofony słyszą drona | Oleh Kropyva, Denys Kril, Karol Skroban |
+| udział | EUDIS Defence Hackathon | Kraków | 26-28.03 | DDDS z symulacją mapy | Oleh Kropyva, Denys Kril, Ihor Paukov, Aleks Nowacki |
+| **5.** z 21 | CASSINI, Space for Water | Wrocław | 24-26.04 | Municipal Water Disaster Copilot: gdzie najpierw potrzeba większej retencji ([film](https://www.youtube.com/watch?v=VRYYEZ5DVx0)) | Irrigator: Oleh Kropyva, Dmytro Verheles, Ihor Paukov, Vladyslav Mytrofanov |
+| udział | Hackology II | Lublin | weekend 23.05 | ShelfSight, produkty na zdjęciach półek sklepowych | z Dmytrem Verhelesem |
+| **2.** z 18 | Drone Innovation Hackathon 2, zadanie counter-UAS | Tampere | 9-11.06 | AeroRozum Detect, małe drony wykrywane na filmie | DDDS dołączyło do zespołu AeroRozum: Oleh Kropyva, Dmytro Verheles, Illia Lipsha, Yehor Tereshchenko, Vladyslav Stadnichuk |
+| udział | European Defense Tech Hackathon | Warszawa | 19-21.06 | Wspólna praca z zespołem AeroRozum | z AeroRozum, projekt 3D: Kateryna Zinchuk |
+| **4.** z 20 | Alien Bazaar | Warszawa | 25-27.09 | [TrashDrop](https://github.com/hapole0n/trashdrop), ramiona robotów, które sortują śmieci | Oleh Kropyva, Dmytro Verheles, Ihor Paukov, Valerii Prykhodzhenko, Vladyslav Mytrofanov |
+| udział | HackNation | Bydgoszcz | 21-22.11 | [KROPKA](https://github.com/hapole0n/hacknation_2026_bydgoszcz_cebularz_team), ustala, kto opublikował adres kryptowalutowy | solo |
+| udział | Ho Ho Hack | Warszawa | 12.12 | Agenci sklepów internetowych, którzy nie zdradzają kluczy API | z zespołem |
+
+Za każdym razem byłem kapitanem swojego zespołu. W Tampere połączyły się dwa zespoły i tam byłem kapitanem DDDS. Na HackNation kapitan miał jednoosobowy zespół i nikt nie złożył skargi.
 
 <p align="center">
-<a href="https://github.com/hapole0n/bus-lock"><img src="assets/bus-lock.gif" width="49%" alt="Bus Lock: Zamek o czterech poziomach, otwierany przez odczyt napięć."></a>
-<a href="https://github.com/hapole0n/trashdrop"><img src="assets/trashdrop.gif" width="49%" alt="TrashDrop: Ściśnij palce w powietrzu, a ramię robota pójdzie za ręką."></a>
+<img src="assets/gallery/01_pitch.webp" width="268" alt="Rzeszów: Oleh z mikrofonem podczas prezentacji">
+<img src="assets/gallery/02_2am.webp" width="268" alt="Rzeszów, druga w nocy: Oleh uśmiecha się i rysuje buźkę na kartce">
+<img src="assets/gallery/03_capybara.webp" width="268" alt="Kraków: pluszowa kapibara zespołu z karteczką">
+<img src="assets/gallery/04_yellow.webp" width="268" alt="Kraków: Oleh przy laptopie oklejonym naklejkami">
+<img src="assets/gallery/05_interview.webp" width="268" alt="Wrocław: wywiad, Oleh trzyma kapibarę">
+<img src="assets/gallery/06_fifth.webp" width="268" alt="Wrocław: zespół na scenie z organizatorami">
+<img src="assets/gallery/07_inventory.webp" width="268" alt="Wrocław: kapibara na stole pełnym puszek">
+<img src="assets/gallery/08_arena.webp" width="268" alt="Tampere: detektor znajduje małego drona w Nokia Arena">
+<img src="assets/gallery/09_award.webp" width="268" alt="Tampere: nagroda za drugie miejsce">
+<img src="assets/gallery/10_warsaw.webp" width="268" alt="Warszawa: Kateryna i Oleh przed ekranem EDTH">
+<img src="assets/gallery/11_humanoid.webp" width="268" alt="Warszawa: Oleh wyciąga rękę do robota humanoidalnego">
+<img src="assets/gallery/12_walk.webp" width="268" alt="Warszawa: robot humanoidalny spaceruje po ogrodzie">
+<img src="assets/gallery/13_stage.webp" width="268" alt="Bydgoszcz: Oleh przy mównicy HackNation">
+<img src="assets/gallery/14_hall.webp" width="268" alt="Bydgoszcz: pełna hala HackNation w czerwonym świetle">
+<img src="assets/gallery/15_mascot.webp" width="268" alt="Bydgoszcz: Oleh z maskotką wydarzenia">
 </p>
+
+Kapibara należy do zespołu. Była w Krakowie i we Wrocławiu, wystąpiła w jednym wywiadzie i nie napisała ani linijki kodu.
+
+<sub>Zdjęcia: European Defense Tech Hub (pitch.jpg), CASSINI Hackathon Wrocław (interview.jpg), Ultrahack (2nd_place.jpg). Zdjęcia tych trzech autorów są też w filmie na górze strony. Pozostałe: nasze zespoły.</sub>
+
+**Napisali o tym:** wydział o [Rzeszowie](https://weii.pollub.pl/aktualnosci/hackathon-okiem-studentow-weii-851.html) i o [Wrocławiu](https://weii.pollub.pl/aktualnosci/cassini-hackathons-space-for-water-we-wroclawiu-884.html), a [miasto Wrocław](https://www.wroclaw.pl/przedsiebiorczy-wroclaw/we-wroclawiu-ruszyl-cassini-hackathon-stworza-innowacyjne-rozwiazania-dla-przyszlosci) zacytowało moją wypowiedź.
+
+## DDDS
+
+<p align="center">
+<img src="assets/ddds/sound.webp" width="400" alt="Kraków: spektrogram dźwięku na żywo na laptopie">
+<img src="assets/ddds/map.webp" width="400" alt="Kraków: symulacja mapy DDDS na laptopie, drony na niej są zmyślone">
+</p>
+
+<sub>spectrogram.avi: spektrogram dźwięku na żywo. simulation.avi: symulacja mapy, drony na niej są zmyślone.</sub>
+
+DDDS, czyli <!-- repo:ddds -->Distributed Drone Detection System<!-- /repo -->, nasłuchuje małych dronów, które latają nisko. Na żywo pokazaliśmy ten system na laptopie z 4 do 8 zewnętrznymi mikrofonami: sieć neuronowa odróżnia dźwięk drona od wiatru, samochodu i agregatu, system podaje kierunek, a wynik widać na ekranie, na radarze i na mapie. Tanie węzły, które łączą się ze sobą bez internetu, są dopiero w planach.
+
+Kod nie jest publiczny, bo to moja własna praca i zachowuję ją dla produktu. Zespół tworzymy we dwóch z Dmytrem Verhelesem. Szukamy ludzi do dźwięku i sieci neuronowych, do płytek drukowanych, do C, C++ i oprogramowania układowego, a także inwestorów: [mail@kropyva.com](mailto:mail@kropyva.com).
+
+## Książka i wystąpienia
+
+<p align="center">
+<img src="assets/gallery/energetics.webp" width="400" alt="Oleh przy mównicy targów ENERGETICS">
+<img src="assets/gallery/book.png" width="400" alt="Książka: Problemy Współczesnej Inżynierii, KAPRINT 2025">
+</p>
+
+- **Rozdział, 2025.** S. M. Słupski, O. Kropyva, S. Metelska, V. Yurevich, D. Czerw: *Alternatywna metoda diagnostyczna wykorzystująca moduły pokładowe jako miejsce niezbędnych parametrów eksploatacyjnych w przypadku trudnych usterek w samochodach*. W: *Problemy Współczesnej Inżynierii: wybrane zagadnienia z zakresu elektrotechniki stosowanej*, Lublin: Wydawnictwo KAPRINT, s. 75-82, ISBN 978-83-943382-4-4 ([rekord](https://pub.pollub.pl/publication/34833/)). Sterowniki w samochodzie i tak mierzą wiele parametrów. Odczytujemy je, żeby znaleźć usterki, których nie wykrywają zwykłe metody, a dane zebraliśmy na prawdziwych samochodach, Fordzie i Tesli.
+- **Prelegent, targi ENERGETICS**, Lublin, 18-20.11.2025.
+- **Referat, XV Sympozjum SNEiI**, Lublin, 10.04.2025: *Ewolucja zastosowania sztucznej inteligencji w diagnostyce samochodowej, wprowadzana przez firmę Launch*. Z Valeryią Yurevich i Sofiią Metelską.
+
+## PRIvE
+
+<p align="center">
+<img src="assets/gallery/prive_1.webp" width="268" alt="PRIvE na targach motoryzacyjnych w 2023 roku, zdjęcie grupowe z balonami">
+<img src="assets/gallery/prive_2.webp" width="268" alt="PRIvE na targach motoryzacyjnych w 2023 roku, stoisko z testerami">
+<img src="assets/gallery/prive_3.webp" width="268" alt="PRIvE na targach motoryzacyjnych w 2023 roku, praca przy czarnym Fordzie">
+</p>
+
+PRIvE to koło naukowe elektroniki samochodowej i użytkowej na naszym wydziale, a ja jestem jego prezesem od października 2024 (członkiem od 2023). Prowadzę spotkania, zapraszam nowe osoby, uczę diagnostyki samochodów i organizuję wyjazdy oraz targi, na których trudno przeoczyć nasze żółte koszulki. W 2023 roku [napisał o nas wydział](https://weii.pollub.pl/aktualnosci/aktywni-studenci-w-kole-naukowym-elektroniki-samochodowej-i-uzytkowej-prive-619.html).
+
+<sub>Zdjęcia: PRIvE, WEiI Politechnika Lubelska.</sub>
+
+## Praca
+
+| Kiedy | Gdzie | Co robiłem |
+|---|---|---|
+| 10.2022 do 10.2026 | SAHIB, Lublin | w niepełnym wymiarze godzin, diagnostyka i naprawa elektroniki samochodowej |
+| lato 2026 | Toyota Auto Park, Lublin | diagnostyka i naprawa instalacji elektrycznych w samochodach, także w hybrydach |
+| lato 2025 | CRH Żagiel Auto (Škoda), Lublin | praktyka w warsztacie dealera |
+| jesień 2024 | PZL-Świdnik | praktyka, projektowanie w CATIA |
+| lato 2024 | Volvo Trucks, Kalinówka | praktyka, naprawa płytek elektronicznych w sterownikach |
+
+**Studia:** inżynierskie od 2022 do 2026 roku, a od marca 2026 magisterskie na specjalności Inżynierskie Zastosowania Informatyki w Elektrotechnice, jedne i drugie na Politechnice Lubelskiej. Praca magisterska: ramię Galaxea A1X sterowane przez VLM i przez VLA oraz porównanie obu sposobów, wspólnie z Dmytrem Verhelesem.
+
+## Z czym pracuję
+
+| | |
+|---|---|
+| Języki | Python, C, C#, Java, TypeScript, Verilog, MATLAB, LaTeX |
+| Magistrale | CAN, GMLAN, UART, SPI, Modbus RTU |
+| Płytki i narzędzia | Raspberry Pi 5, TI LaunchPad (C2000), AVR, oscyloskop, testery Launch |
+| Roboty | ramiona SO-101 i reBot, okulary Snap Spectacles, Galaxea A1X |
+| Dane i symulacje | NumPy, scikit-learn, Simulink |
+| Aplikacje i reszta | React, NestJS, PostgreSQL, Docker, GitHub Actions |
 
 ## Wszystkie repozytoria
 
+<!-- projects:start -->
 ### Sprzęt i roboty
 
 | Repozytorium | Co to jest | Wynik |
@@ -22,16 +137,25 @@ Buduję sprzęt, roboty i oprogramowanie, które nimi steruje. Studiuję na stud
 | [trashdrop](https://github.com/hapole0n/trashdrop) | Ściśnij palce w powietrzu, a ramię robota pójdzie za ręką. | 4. miejsce z 20 zespołów, 476 testów |
 | [motor-control-labs](https://github.com/hapole0n/motor-control-labs) | Silnik prądu stałego, mostek H i trzy regulatory w kaskadzie. | 100 rad/s w 0,13 s, najwyżej 30 A |
 
+### AI i dane
+
+| Repozytorium | Co to jest | Wynik |
+|---|---|---|
+| [npz-zmiany-skorne](https://github.com/hapole0n/npz-zmiany-skorne) | Pięć rodzajów zmian skórnych rozpoznawanych po teksturze. | 43,1 % na zbiorze testowym, zgadywanie daje 20 % |
+| [npz-tekstury-kylberg](https://github.com/hapole0n/npz-tekstury-kylberg) | Dziesięć materiałów, od ryżu po granit, rozpoznawanych po teksturze. | 10 klas, 1600 obrazów |
+
 ### Bezpieczeństwo
 
 | Repozytorium | Co to jest | Wynik |
 |---|---|---|
 | [bus-lock](https://github.com/hapole0n/bus-lock) | Zamek o czterech poziomach, otwierany przez odczyt napięć. | otwarte 2400 z 2400 losowych zamków, 399 testów |
+| [cbsa_2026_docker_lab_pollub](https://github.com/hapole0n/cbsa_2026_docker_lab_pollub) | Laboratorium bezpieczeństwa w Dockerze: cele, skanery, sprawozdanie. | 24 strony sprawozdania |
 
 ### Własne produkty i narzędzia
 
 | Repozytorium | Co to jest | Wynik |
 |---|---|---|
+| [hacknation_2026_bydgoszcz_cebularz_team](https://github.com/hapole0n/hacknation_2026_bydgoszcz_cebularz_team) | KROPKA ustala, kto opublikował adres kryptowalutowy. | solo, HackNation 2026 |
 | [beamer-theme-desktop95](https://github.com/hapole0n/beamer-theme-desktop95) | Motyw LaTeX, który zamienia slajdy w pulpit z 1995 roku. | 47 ikon, trzy silniki LaTeX |
 
 ### Inne prace ze studiów
@@ -39,21 +163,18 @@ Buduję sprzęt, roboty i oprogramowanie, które nimi steruje. Studiuję na stud
 | Repozytorium | Co to jest | Wynik |
 |---|---|---|
 | [java-swing-games](https://github.com/hapole0n/java-swing-games) | Pięć programów w Javie na jednym pulpicie, każdy umie grać sam. | najkrótsze rozwiązania piętnastki, 40 testów |
+<!-- projects:end -->
 
-## Hackathony w 2026 roku
+## Załoga tego pulpitu
 
-| Miejsce | Wydarzenie | Miasto | Data | Co zbudowaliśmy |
-|---|---|---|---|---|
-| 2. | Detect and Defend | Rzeszów | 03.2026 | DDDS, akustyczny radar dronów |
-|  | EUDIS Defence Hackathon | Kraków | 03.2026 | DDDS, kolejność celów |
-| 5. | CASSINI, Space for Water | Wrocław | 04.2026 | Mapa powodzi dla wodociągów |
-|  | Hackology | Lublin | 05.2026 |  |
-| 2. | Drone Innovation Hackathon 2 | Tampere | 06.2026 | AeroRozum Detect, z innym zespołem |
-|  | European Defense Tech Hackathon | Warszawa | 06.2026 | DDDS |
-| 4. | Alien Bazaar | Warszawa | 09.2026 | [TrashDrop, robot sortujący](https://github.com/hapole0n/trashdrop) |
-|  | HackNation | Bydgoszcz | 11.2026 | KROPKA, adresy kryptowalut |
-|  | HoHoHack |  | 12.2026 |  |
+<img src="assets/icons/cebularz.png" width="32" alt="Ikona cebularza"> **Cebularz.** Lubelski placek z cebulą. Moja nazwa na GitHubie i mój przycisk Start.
+
+<img src="assets/icons/capybara.png" width="32" alt="Ikona kapibary"> **Kapibara.** Kontakt z mediami. Dowód: interview.jpg.
+
+<img src="assets/icons/hare.png" width="32" alt="Ikona zająca"> **Petryk.** Pikselowy zając, który mieszka na pasku zadań mojego laptopa i reaguje na swoje imię. Marchewek nie obsługuje.
 
 ## Kontakt
 
-[mail@kropyva.com](mailto:mail@kropyva.com), [kropyva.com](https://kropyva.com)
+[mail@kropyva.com](mailto:mail@kropyva.com) | [LinkedIn](https://www.linkedin.com/in/oleh-kropyva/) | [kropyva.com](https://kropyva.com)
+
+<sub>Teksty, filmy i zdjęcia: moje i moich zespołów, wszelkie prawa zastrzeżone. Podpisane zdjęcia należą do ich autorów.</sub>
