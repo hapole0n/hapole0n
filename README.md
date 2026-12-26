@@ -135,7 +135,7 @@ PRIvE is the student research group for automotive and consumer electronics at o
 | Repository | What it is | Result |
 |---|---|---|
 | [trashdrop](https://github.com/hapole0n/trashdrop) | Pinch the air, and a robot arm follows your hand. | 4th place of 20 teams, 476 tests |
-| [motor-control-labs](https://github.com/hapole0n/motor-control-labs) | A DC motor, an H bridge and three controllers in cascade. | 100 rad/s in 0.13 s, at most 30 A |
+| [motor-control-labs](https://github.com/hapole0n/motor-control-labs) | A DC motor that starts without passing its speed. | 100 rad/s in 0.13 s, at most 30 A |
 
 ### AI and data
 
