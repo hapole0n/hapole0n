@@ -1,20 +1,135 @@
 English | [Polski](README.pl.md)
 
-<a href="https://hapole0n.github.io"><img src="assets/profil.gif" width="100%" alt="A desktop from 1995: Oleh Kropyva, a list of hackathons and a film of a robot arm"></a>
+<a href="https://hapole0n.github.io">
+<picture>
+  <source srcset="assets/header.avif" type="image/avif">
+  <img src="assets/header.webp" width="840" alt="A desktop from 1995. A cursor opens films of projects and hackathons one after another, next to them a page with the name Oleh Kropyva and a photo of the same event.">
+</picture>
+</a>
 
-I build hardware, robots and the software that runs them. I am a master's student at Lublin University of Technology in Poland, with three years in a workshop for car electronics behind me. In 2026 I went to nine hackathons, mostly as the team leader.
+I build hardware, robots and the software that runs them. I am a master's student at Lublin University of Technology and I lead the student research group PRIvE. For four years I also repaired car electronics. In 2026 I went to nine hackathons and founded DDDS, a system that finds small drones by their sound.
 
-**[hapole0n.github.io](https://hapole0n.github.io)** is the same desktop, and it works. Type a secret and watch a power attack read it back, drive a motor, look for a drone with four microphones, move a robot arm.
+The desktop above is a film. The one on **[hapole0n.github.io](https://hapole0n.github.io)** works: type a secret and watch a power attack read it back, drive a motor, look for a drone with four microphones, move a robot arm.
 
 ## Start here
 
+<!-- cards:start -->
 <p align="center">
-<a href="https://github.com/hapole0n/bus-lock"><img src="assets/bus-lock.gif" width="49%" alt="Bus Lock: A lock with four levels, opened by reading voltages."></a>
-<a href="https://github.com/hapole0n/trashdrop"><img src="assets/trashdrop.gif" width="49%" alt="TrashDrop: Pinch the air, and a robot arm follows your hand."></a>
+<img src="assets/cards/bcm-can-stand.en.webp" width="400" alt="BCM stand: the switches of the stand are pressed, then an oscilloscope shows a CAN frame">
+<img src="assets/cards/aes128-power-attack.en.webp" width="400" alt="AES power attack: 256 guesses for a key byte, the right one stands out">
+<a href="https://github.com/hapole0n/bus-lock"><img src="assets/cards/bus-lock.en.webp" width="400" alt="Bus Lock: signals on a scope and four locks that open one after another"></a>
+<a href="https://github.com/hapole0n/npz-zmiany-skorne"><img src="assets/cards/npz-zmiany-skorne.en.webp" width="400" alt="Skin lesions: borders between five classes move while features are added"></a>
+<a href="https://github.com/hapole0n/trashdrop"><img src="assets/cards/trashdrop.en.webp" width="400" alt="TrashDrop: a hand seen through smart glasses, then two robot arms"></a>
+<img src="assets/cards/ddds.en.webp" width="400" alt="DDDS: a radar on a laptop turns from blue to magenta when a drone is heard">
 </p>
+<!-- cards:end -->
+
+The <!-- repo:bcm-can-stand -->BCM stand<!-- /repo --> is my engineering thesis: a body control module from an Opel Astra J, its lamps, its switches and its two CAN buses on one board. The hard part was waking the module up without the car. The stand is at the university now and students learn on it.
+
+The <!-- repo:aes128-power-attack -->AES attack<!-- /repo --> starts from a cipher core in Verilog. Its simulated power use is enough to calculate the secret key. A second, masked core is there to stop exactly this.
+
+## Hackathons in 2026
+
+| Place | Event | City | Date | What we built | Team |
+|---|---|---|---|---|---|
+| **2nd** of 16 | Detect and Defend | Rzeszów | 6-8.03 | <!-- repo:ddds -->DDDS<!-- /repo -->, a drone heard by microphones | Oleh Kropyva, Denys Kril, Karol Skroban |
+| took part | EUDIS Defence Hackathon | Kraków | 26-28.03 | DDDS, with a simulation of the map | Oleh Kropyva, Denys Kril, Ihor Paukov, Aleks Nowacki |
+| **5th** of 21 | CASSINI, Space for Water | Wrocław | 24-26.04 | Municipal Water Disaster Copilot: where more flood retention is needed first ([film](https://www.youtube.com/watch?v=VRYYEZ5DVx0)) | Irrigator: Oleh Kropyva, Dmytro Verheles, Ihor Paukov, Vladyslav Mytrofanov |
+| took part | Hackology II | Lublin | weekend of 23.05 | ShelfSight, products on photos of shop shelves | with Dmytro Verheles |
+| **2nd** of 18 | Drone Innovation Hackathon 2, counter-UAS challenge | Tampere | 9-11.06 | AeroRozum Detect, small drones found on video | DDDS joined the team AeroRozum: Oleh Kropyva, Dmytro Verheles, Illia Lipsha, Yehor Tereshchenko, Vladyslav Stadnichuk |
+| took part | European Defense Tech Hackathon | Warsaw | 19-21.06 | Joint work with the team AeroRozum | with AeroRozum, 3D design by Kateryna Zinchuk |
+| **4th** of 20 | Alien Bazaar | Warsaw | 25-27.09 | [TrashDrop](https://github.com/hapole0n/trashdrop), robot arms that sort trash | Oleh Kropyva, Dmytro Verheles, Ihor Paukov, Valerii Prykhodzhenko, Vladyslav Mytrofanov |
+| took part | HackNation | Bydgoszcz | 21-22.11 | [KROPKA](https://github.com/hapole0n/hacknation_2026_bydgoszcz_cebularz_team), finds who published a crypto address | solo |
+| took part | Ho Ho Hack | Warsaw | 12.12 | Agents of online shops that do not give away API keys | with a team |
+
+I was the captain of my team every time. In Tampere two teams joined, there I was the captain of DDDS. At HackNation the captain had a team of one and no complaints were filed.
+
+<p align="center">
+<img src="assets/gallery/01_pitch.webp" width="268" alt="Rzeszów: Oleh with a microphone during the pitch">
+<img src="assets/gallery/02_2am.webp" width="268" alt="Rzeszów, two in the morning: Oleh smiles and draws a smiley on paper">
+<img src="assets/gallery/03_capybara.webp" width="268" alt="Kraków: the plush capybara of the team with a note">
+<img src="assets/gallery/04_yellow.webp" width="268" alt="Kraków: Oleh at a laptop covered with stickers">
+<img src="assets/gallery/05_interview.webp" width="268" alt="Wrocław: an interview, Oleh holds the capybara">
+<img src="assets/gallery/06_fifth.webp" width="268" alt="Wrocław: the team on the stage with the organisers">
+<img src="assets/gallery/07_inventory.webp" width="268" alt="Wrocław: the capybara on a table full of cans">
+<img src="assets/gallery/08_arena.webp" width="268" alt="Tampere: the detector finds a small drone in Nokia Arena">
+<img src="assets/gallery/09_award.webp" width="268" alt="Tampere: the award for the second place">
+<img src="assets/gallery/10_warsaw.webp" width="268" alt="Warsaw: Kateryna and Oleh in front of the screen of EDTH">
+<img src="assets/gallery/11_humanoid.webp" width="268" alt="Warsaw: Oleh reaches out to a humanoid robot">
+<img src="assets/gallery/12_walk.webp" width="268" alt="Warsaw: a humanoid robot walks in a garden">
+<img src="assets/gallery/13_stage.webp" width="268" alt="Bydgoszcz: Oleh at the lectern of HackNation">
+<img src="assets/gallery/14_hall.webp" width="268" alt="Bydgoszcz: the full hall of HackNation in red light">
+<img src="assets/gallery/15_mascot.webp" width="268" alt="Bydgoszcz: Oleh with the mascot of the event">
+</p>
+
+The capybara belongs to the team. It was in Kraków and in Wrocław, attended one interview and has not written a line of code.
+
+<sub>Photos: European Defense Tech Hub (pitch.jpg), CASSINI Hackathon Wrocław (interview.jpg), Ultrahack (2nd_place.jpg). Photos by all three are also in the header. The rest: our teams.</sub>
+
+**Written about it:** the faculty on [Rzeszów](https://weii.pollub.pl/aktualnosci/hackathon-okiem-studentow-weii-851.html) and on [Wrocław](https://weii.pollub.pl/aktualnosci/cassini-hackathons-space-for-water-we-wroclawiu-884.html), the [city of Wrocław](https://www.wroclaw.pl/przedsiebiorczy-wroclaw/we-wroclawiu-ruszyl-cassini-hackathon-stworza-innowacyjne-rozwiazania-dla-przyszlosci) with a quote from me (all in Polish).
+
+## DDDS
+
+<p align="center">
+<img src="assets/ddds/sound.webp" width="400" alt="Kraków: a live spectrogram of the sound on a laptop">
+<img src="assets/ddds/map.webp" width="400" alt="Kraków: a simulation of the DDDS map on a laptop, the drones on it are invented">
+</p>
+
+<sub>spectrogram.avi: a live spectrogram of the sound. simulation.avi: a simulation of the map, the drones on it are invented.</sub>
+
+DDDS, the <!-- repo:ddds -->Distributed Drone Detection System<!-- /repo -->, listens for small drones that fly low. Shown live so far, on a laptop with 4 to 8 external microphones: a neural network tells the sound of a drone from the wind, a car or a generator, the system gives the direction, and the result is shown on the screen, on a radar and on a map. Cheap nodes that talk to each other without the internet are planned, not built.
+
+The code is not public: this is my own development and I keep it for the product. The team is Dmytro Verheles and me. We look for people for sound and neural networks, for circuit boards, for C, C++ and firmware, and for investors: [mail@kropyva.com](mailto:mail@kropyva.com).
+
+## Book and talks
+
+<p align="center">
+<img src="assets/gallery/energetics.webp" width="400" alt="Oleh at the lectern of the ENERGETICS trade fair">
+<img src="assets/gallery/book.png" width="400" alt="The book: Problemy Współczesnej Inżynierii, KAPRINT 2025">
+</p>
+
+- **Chapter, 2025.** S. M. Słupski, O. Kropyva, S. Metelska, V. Yurevich, D. Czerw: *Alternatywna metoda diagnostyczna wykorzystująca moduły pokładowe jako miejsce niezbędnych parametrów eksploatacyjnych w przypadku trudnych usterek w samochodach*. In: *Problemy Współczesnej Inżynierii: wybrane zagadnienia z zakresu elektrotechniki stosowanej*, Lublin: Wydawnictwo KAPRINT, pp. 75-82, ISBN 978-83-943382-4-4 ([record](https://pub.pollub.pl/publication/34833/)). The control units of a car already measure a lot. We read them to find faults that the usual methods miss, on real cars, Ford and Tesla.
+- **Speaker, ENERGETICS trade fair**, Lublin, 18-20.11.2025.
+- **Talk, XV Symposium SNEiI**, Lublin, 10.04.2025: how AI came into car diagnostics, on the example of Launch testers. With Valeryia Yurevich and Sofiia Metelska.
+
+## PRIvE
+
+<p align="center">
+<img src="assets/gallery/prive_1.webp" width="268" alt="PRIvE at a car fair in 2023, group photo with balloons">
+<img src="assets/gallery/prive_2.webp" width="268" alt="PRIvE at a car fair in 2023, the stand with testers">
+<img src="assets/gallery/prive_3.webp" width="268" alt="PRIvE at a car fair in 2023, work at a black Ford">
+</p>
+
+PRIvE is the student research group for automotive and consumer electronics at our faculty, and I have been its president since October 2024 (a member since 2023). I lead the meetings, recruit people, teach car diagnostics and organise trips and trade fairs, where the yellow T-shirt is hard to miss. The faculty [wrote about us](https://weii.pollub.pl/aktualnosci/aktywni-studenci-w-kole-naukowym-elektroniki-samochodowej-i-uzytkowej-prive-619.html) in 2023, in Polish.
+
+<sub>Photos: PRIvE, WEiI Politechnika Lubelska.</sub>
+
+## Work
+
+| When | Where | What I did |
+|---|---|---|
+| 10.2022 to 10.2026 | SAHIB, Lublin | part-time, diagnostics and repair of car electronics |
+| summer 2026 | Toyota Auto Park, Lublin | diagnostics and repair of car electrics, hybrids |
+| summer 2025 | CRH Żagiel Auto (Škoda), Lublin | internship in the workshop of a dealer |
+| autumn 2024 | PZL-Świdnik | internship, design work in CATIA |
+| summer 2024 | Volvo Trucks, Kalinówka | internship, board level repair of control units |
+
+**Studies:** engineer's degree, 2022 to 2026, and since March 2026 master's studies in Engineering Applications of Computer Science in Electrical Engineering, both at Lublin University of Technology. Master's thesis: a Galaxea A1X robot arm controlled by a VLM and by a VLA, and a comparison of the two, together with Dmytro Verheles.
+
+## What I work with
+
+| | |
+|---|---|
+| Languages | Python, C, C#, Java, TypeScript, Verilog, MATLAB, LaTeX |
+| Buses | CAN, GMLAN, UART, SPI, Modbus RTU |
+| Boards and tools | Raspberry Pi 5, TI LaunchPad (C2000), AVR, oscilloscope, Launch testers |
+| Robots | SO-101 and reBot arms, Snap Spectacles, Galaxea A1X |
+| Data and simulation | NumPy, scikit-learn, Simulink |
+| Web and the rest | React, NestJS, PostgreSQL, Docker, GitHub Actions |
 
 ## All repositories
 
+<!-- projects:start -->
 ### Hardware and robots
 
 | Repository | What it is | Result |
@@ -22,16 +137,25 @@ I build hardware, robots and the software that runs them. I am a master's studen
 | [trashdrop](https://github.com/hapole0n/trashdrop) | Pinch the air, and a robot arm follows your hand. | 4th place of 20 teams, 476 tests |
 | [motor-control-labs](https://github.com/hapole0n/motor-control-labs) | A DC motor, an H bridge and three controllers in cascade. | 100 rad/s in 0.13 s, at most 30 A |
 
+### AI and data
+
+| Repository | What it is | Result |
+|---|---|---|
+| [npz-zmiany-skorne](https://github.com/hapole0n/npz-zmiany-skorne) | Five kinds of skin lesions told apart by texture. | 43.1 % on the test set, guessing gives 20 % |
+| [npz-tekstury-kylberg](https://github.com/hapole0n/npz-tekstury-kylberg) | Ten materials, from rice to granite, told apart by texture. | 10 classes, 1,600 images |
+
 ### Security
 
 | Repository | What it is | Result |
 |---|---|---|
 | [bus-lock](https://github.com/hapole0n/bus-lock) | A lock with four levels, opened by reading voltages. | 2,400 of 2,400 random locks opened, 399 tests |
+| [cbsa_2026_docker_lab_pollub](https://github.com/hapole0n/cbsa_2026_docker_lab_pollub) | A security lab in Docker: targets, scanners, a report. | 24 pages of report |
 
 ### My own products and tools
 
 | Repository | What it is | Result |
 |---|---|---|
+| [hacknation_2026_bydgoszcz_cebularz_team](https://github.com/hapole0n/hacknation_2026_bydgoszcz_cebularz_team) | KROPKA finds who published a crypto address. | solo, HackNation 2026 |
 | [beamer-theme-desktop95](https://github.com/hapole0n/beamer-theme-desktop95) | A LaTeX theme that turns slides into a desktop from 1995. | 47 icons, three LaTeX engines |
 
 ### Other coursework
@@ -39,21 +163,18 @@ I build hardware, robots and the software that runs them. I am a master's studen
 | Repository | What it is | Result |
 |---|---|---|
 | [java-swing-games](https://github.com/hapole0n/java-swing-games) | Five Java programs on one desktop, each can play itself. | the shortest solutions of the 15 puzzle, 40 tests |
+<!-- projects:end -->
 
-## Hackathons in 2026
+## Staff of this desktop
 
-| Place | Event | City | Date | What we built |
-|---|---|---|---|---|
-| 2nd | Detect and Defend | Rzeszów | 03.2026 | DDDS, acoustic drone radar |
-|  | EUDIS Defence Hackathon | Kraków | 03.2026 | DDDS, order of targets |
-| 5th | CASSINI, Space for Water | Wrocław | 04.2026 | Flood map for a water company |
-|  | Hackology | Lublin | 05.2026 |  |
-| 2nd | Drone Innovation Hackathon 2 | Tampere | 06.2026 | AeroRozum Detect, with another team |
-|  | European Defense Tech Hackathon | Warsaw | 06.2026 | DDDS |
-| 4th | Alien Bazaar | Warsaw | 09.2026 | [TrashDrop, sorting robot](https://github.com/hapole0n/trashdrop) |
-|  | HackNation | Bydgoszcz | 11.2026 | KROPKA, crypto addresses |
-|  | HoHoHack |  | 12.2026 |  |
+<img src="assets/icons/cebularz.png" width="32" alt="Icon of a cebularz"> **Cebularz.** A flatbread with onion from Lublin. My display name and my Start button.
+
+<img src="assets/icons/capybara.png" width="32" alt="Icon of a capybara"> **Capybara.** Public relations. See interview.jpg.
+
+<img src="assets/icons/hare.png" width="32" alt="Icon of a hare"> **Petryk.** A pixel hare that lives in the taskbar of my laptop and reacts to its name. Carrots are not supported.
 
 ## Contact
 
-[mail@kropyva.com](mailto:mail@kropyva.com), [kropyva.com](https://kropyva.com)
+[mail@kropyva.com](mailto:mail@kropyva.com) | [LinkedIn](https://www.linkedin.com/in/oleh-kropyva/) | [kropyva.com](https://kropyva.com)
+
+<sub>Texts, films and photos: mine and my teams', all rights reserved. Photos with a credit belong to their authors.</sub>
