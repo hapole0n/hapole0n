@@ -134,7 +134,7 @@ PRIvE to koło naukowe elektroniki samochodowej i użytkowej na naszym wydziale,
 
 | Repozytorium | Co to jest | Wynik |
 |---|---|---|
-| [trashdrop](https://github.com/hapole0n/trashdrop) | Ściśnij palce w powietrzu, a ramię robota pójdzie za ręką. | 4. miejsce z 20 zespołów, 476 testów |
+| [trashdrop](https://github.com/hapole0n/trashdrop) | Złącz palce w powietrzu, a ramię robota pójdzie za ręką. | 4. miejsce na 20 zespołów, testy: 486 |
 | [motor-control-labs](https://github.com/hapole0n/motor-control-labs) | Silnik prądu stałego, który nie przekracza prędkości. | 100 rad/s w 0,13 s, najwyżej 30 A |
 
 ### AI i dane
