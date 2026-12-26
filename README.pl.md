@@ -165,7 +165,7 @@ PRIvE to koło naukowe elektroniki samochodowej i użytkowej na naszym wydziale,
 | Repozytorium | Co to jest | Wynik |
 |---|---|---|
 | [hacknation_2026_bydgoszcz_cebularz_team](https://github.com/hapole0n/hacknation_2026_bydgoszcz_cebularz_team) | KROPKA ustala, kto opublikował adres kryptowalutowy. | solo, HackNation 2026 |
-| [beamer-theme-desktop95](https://github.com/hapole0n/beamer-theme-desktop95) | Motyw LaTeX, który zamienia slajdy w pulpit z 1995 roku. | 47 ikon, trzy silniki LaTeX |
+| [beamer-theme-desktop95](https://github.com/hapole0n/beamer-theme-desktop95) | Motyw LaTeX, który zamienia slajdy w pulpit z 1995 roku. | 53 ikony, 4 zestawy kolorów, trzy silniki LaTeX |
 
 ### Inne prace ze studiów
 

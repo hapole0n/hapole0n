@@ -165,7 +165,7 @@ PRIvE is the student research group for automotive and consumer electronics at o
 | Repository | What it is | Result |
 |---|---|---|
 | [hacknation_2026_bydgoszcz_cebularz_team](https://github.com/hapole0n/hacknation_2026_bydgoszcz_cebularz_team) | KROPKA finds who published a crypto address. | solo, HackNation 2026 |
-| [beamer-theme-desktop95](https://github.com/hapole0n/beamer-theme-desktop95) | A LaTeX theme that turns slides into a desktop from 1995. | 47 icons, three LaTeX engines |
+| [beamer-theme-desktop95](https://github.com/hapole0n/beamer-theme-desktop95) | A LaTeX theme that turns slides into a desktop from 1995. | 53 icons, 4 colour schemes, three LaTeX engines |
 
 ### Other coursework
 
