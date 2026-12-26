@@ -148,7 +148,7 @@ PRIvE is the student research group for automotive and consumer electronics at o
 
 | Repository | What it is | Result |
 |---|---|---|
-| [bus-lock](https://github.com/hapole0n/bus-lock) | A lock with four levels, opened by reading voltages. | 2,400 of 2,400 random locks opened, 399 tests |
+| [bus-lock](https://github.com/hapole0n/bus-lock) | A lock with four levels, opened by reading voltages. | 2,400 of 2,400 random locks opened, 448 tests |
 | [cbsa_2026_docker_lab_pollub](https://github.com/hapole0n/cbsa_2026_docker_lab_pollub) | A security lab in Docker: targets, scanners, a report. | 24 pages of report |
 
 ### My own products and tools

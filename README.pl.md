@@ -148,7 +148,7 @@ PRIvE to koło naukowe elektroniki samochodowej i użytkowej na naszym wydziale,
 
 | Repozytorium | Co to jest | Wynik |
 |---|---|---|
-| [bus-lock](https://github.com/hapole0n/bus-lock) | Zamek o czterech poziomach, otwierany przez odczyt napięć. | otwarte 2400 z 2400 losowych zamków, 399 testów |
+| [bus-lock](https://github.com/hapole0n/bus-lock) | Zamek o czterech poziomach, otwierany przez odczyt napięć. | otwarte 2400 z 2400 losowych zamków, 448 testów |
 | [cbsa_2026_docker_lab_pollub](https://github.com/hapole0n/cbsa_2026_docker_lab_pollub) | Laboratorium bezpieczeństwa w Dockerze: cele, skanery, sprawozdanie. | 24 strony sprawozdania |
 
 ### Własne produkty i narzędzia
