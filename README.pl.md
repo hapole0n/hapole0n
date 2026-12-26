@@ -171,7 +171,7 @@ PRIvE to koło naukowe elektroniki samochodowej i użytkowej na naszym wydziale,
 
 | Repozytorium | Co to jest | Wynik |
 |---|---|---|
-| [java-swing-games](https://github.com/hapole0n/java-swing-games) | Pięć programów w Javie na jednym pulpicie, każdy umie grać sam. | najkrótsze rozwiązania piętnastki, 40 testów |
+| [java-swing-games](https://github.com/hapole0n/java-swing-games) | Pięć programów w Javie na jednym pulpicie, każdy umie grać sam. | 50,1 % zwykłych tasowań nie ma rozwiązania, 62 testy |
 <!-- projects:end -->
 
 ## Załoga tego pulpitu

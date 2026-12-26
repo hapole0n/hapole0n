@@ -171,7 +171,7 @@ PRIvE is the student research group for automotive and consumer electronics at o
 
 | Repository | What it is | Result |
 |---|---|---|
-| [java-swing-games](https://github.com/hapole0n/java-swing-games) | Five Java programs on one desktop, each can play itself. | the shortest solutions of the 15 puzzle, 40 tests |
+| [java-swing-games](https://github.com/hapole0n/java-swing-games) | Five Java programs on one desktop, each can play itself. | 50.1 % of plain shuffles cannot be solved, 62 tests |
 <!-- projects:end -->
 
 ## Staff of this desktop
