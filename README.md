@@ -15,26 +15,26 @@ The desktop above is a film. The one on **[hapole0n.github.io](https://hapole0n.
 
 <!-- cards:start -->
 <p align="center">
-<img src="assets/cards/bcm-can-stand.en.webp" width="400" alt="BCM stand: the switches of the stand are pressed, then an oscilloscope shows a CAN frame">
-<img src="assets/cards/aes128-power-attack.en.webp" width="400" alt="AES power attack: 256 guesses for a key byte, the right one stands out">
+<a href="https://github.com/hapole0n/bcm-can-stand"><img src="assets/cards/bcm-can-stand.en.webp" width="400" alt="BCM stand: the switches of the stand are pressed, then an oscilloscope shows a CAN frame"></a>
+<a href="https://github.com/hapole0n/aes128-power-attack"><img src="assets/cards/aes128-power-attack.en.webp" width="400" alt="AES power attack: 256 guesses for a key byte, the right one stands out"></a>
 <a href="https://github.com/hapole0n/bus-lock"><img src="assets/cards/bus-lock.en.webp" width="400" alt="Bus Lock: signals on a scope and four locks that open one after another"></a>
 <a href="https://github.com/hapole0n/npz-zmiany-skorne"><img src="assets/cards/npz-zmiany-skorne.en.webp" width="400" alt="Skin lesions: borders between five classes move while features are added"></a>
 <a href="https://github.com/hapole0n/trashdrop"><img src="assets/cards/trashdrop.en.webp" width="400" alt="TrashDrop: a hand seen through smart glasses, then two robot arms"></a>
-<img src="assets/cards/ddds.en.webp" width="400" alt="DDDS: a radar on a laptop turns from blue to magenta when a drone is heard">
+<a href="https://github.com/hapole0n/ddds"><img src="assets/cards/ddds.en.webp" width="400" alt="DDDS: a radar on a laptop turns from blue to magenta when a drone is heard"></a>
 </p>
 <!-- cards:end -->
 
-The <!-- repo:bcm-can-stand -->BCM stand<!-- /repo --> is my engineering thesis: a body control module from an Opel Astra J, its lamps, its switches and its two CAN buses on one board. The hard part was waking the module up without the car. The stand is at the university now and students learn on it.
+The <!-- repo:bcm-can-stand -->[BCM stand](https://github.com/hapole0n/bcm-can-stand)<!-- /repo --> is my engineering thesis: a body control module from an Opel Astra J, its lamps, its switches and its two CAN buses on one board. The hard part was waking the module up without the car. The stand is at the university now and students learn on it.
 
-The <!-- repo:aes128-power-attack -->AES attack<!-- /repo --> starts from a cipher core in Verilog. Its simulated power use is enough to calculate the secret key. A second, masked core is there to stop exactly this.
+The <!-- repo:aes128-power-attack -->[AES attack](https://github.com/hapole0n/aes128-power-attack)<!-- /repo --> starts from a cipher core in Verilog. Its simulated power use is enough to calculate the secret key. A second, masked core is there to stop exactly this.
 
 ## Hackathons in 2026
 
 | Place | Event | City | Date | What we built | Team |
 |---|---|---|---|---|---|
-| **2nd** of 16 | Detect and Defend | Rzeszów | 6-8.03 | <!-- repo:ddds -->DDDS<!-- /repo -->, a drone heard by microphones | Oleh Kropyva, Denys Kril, Karol Skroban |
+| **2nd** of 16 | Detect and Defend | Rzeszów | 6-8.03 | <!-- repo:ddds -->[DDDS](https://github.com/hapole0n/ddds)<!-- /repo -->, a drone heard by microphones | Oleh Kropyva, Denys Kril, Karol Skroban |
 | took part | EUDIS Defence Hackathon | Kraków | 26-28.03 | DDDS, with a simulation of the map | Oleh Kropyva, Denys Kril, Ihor Paukov, Aleks Nowacki |
-| **5th** of 21 | CASSINI, Space for Water | Wrocław | 24-26.04 | Municipal Water Disaster Copilot: where more flood retention is needed first ([film](https://www.youtube.com/watch?v=VRYYEZ5DVx0)) | Irrigator: Oleh Kropyva, Dmytro Verheles, Ihor Paukov, Vladyslav Mytrofanov |
+| **5th** of 21 | CASSINI, Space for Water | Wrocław | 24-26.04 | [Municipal Water Disaster Copilot](https://github.com/hapole0n/flood-copilot): where more flood retention is needed first ([film](https://www.youtube.com/watch?v=VRYYEZ5DVx0)) | Irrigator: Oleh Kropyva, Dmytro Verheles, Ihor Paukov, Vladyslav Mytrofanov |
 | took part | Hackology II | Lublin | weekend of 23.05 | ShelfSight, products on photos of shop shelves | with Dmytro Verheles |
 | **2nd** of 18 | Drone Innovation Hackathon 2, counter-UAS challenge | Tampere | 9-11.06 | AeroRozum Detect, small drones found on video | DDDS joined the team AeroRozum: Oleh Kropyva, Dmytro Verheles, Illia Lipsha, Yehor Tereshchenko, Vladyslav Stadnichuk |
 | took part | European Defense Tech Hackathon | Warsaw | 19-21.06 | Joint work with the team AeroRozum | with AeroRozum, 3D design by Kateryna Zinchuk |
@@ -86,7 +86,7 @@ The capybara belongs to the team. It was in Kraków and in Wrocław, attended on
 
 <sub>spectrogram.avi: a live spectrogram of the sound. simulation.avi: a simulation of the map, the drones on it are invented.</sub>
 
-DDDS, the <!-- repo:ddds -->Distributed Drone Detection System<!-- /repo -->, listens for small drones that fly low. Shown live so far, on a laptop with 4 to 8 external microphones: a neural network tells the sound of a drone from the wind, a car or a generator, the system gives the direction, and the result is shown on the screen, on a radar and on a map. Cheap listening posts that talk to each other without the internet are planned, not built.
+DDDS, the <!-- repo:ddds -->[Distributed Drone Detection System](https://github.com/hapole0n/ddds)<!-- /repo -->, listens for small drones that fly low. Shown live so far, on a laptop with 4 to 8 external microphones: a neural network tells the sound of a drone from the wind, a car or a generator, the system gives the direction, and the result is shown on the screen, on a radar and on a map. Cheap listening posts that talk to each other without the internet are planned, not built.
 
 The code is not public: this is my own development and I keep it for the product. The team is Dmytro Verheles and me. We look for people for sound and neural networks, for circuit boards, for C, C++ and firmware, and for investors: [mail@kropyva.com](mailto:mail@kropyva.com).
 
@@ -136,7 +136,9 @@ PRIvE is the student research group for automotive and consumer electronics at o
 | Data and simulation | NumPy, scikit-learn, Simulink |
 | Web and the rest | React, NestJS, PostgreSQL, Docker, GitHub Actions |
 
-## All repositories
+## More projects
+
+A click opens a group. The same list with pictures, a search field and a filter by language is in the window [Projects](https://hapole0n.github.io/#projects) of my page.
 
 <!-- projects:start -->
 ### Hardware and robots

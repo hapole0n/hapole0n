@@ -15,26 +15,26 @@ Pulpit u góry to film. Ten na stronie **[hapole0n.github.io](https://hapole0n.g
 
 <!-- cards:start -->
 <p align="center">
-<img src="assets/cards/bcm-can-stand.pl.webp" width="400" alt="Stanowisko BCM: przełączniki stanowiska, potem ramka CAN na oscyloskopie">
-<img src="assets/cards/aes128-power-attack.pl.webp" width="400" alt="Atak na AES: 256 prób dla jednego bajtu klucza, właściwa się wyróżnia">
+<a href="https://github.com/hapole0n/bcm-can-stand"><img src="assets/cards/bcm-can-stand.pl.webp" width="400" alt="Stanowisko BCM: przełączniki stanowiska, potem ramka CAN na oscyloskopie"></a>
+<a href="https://github.com/hapole0n/aes128-power-attack"><img src="assets/cards/aes128-power-attack.pl.webp" width="400" alt="Atak na AES: 256 prób dla jednego bajtu klucza, właściwa się wyróżnia"></a>
 <a href="https://github.com/hapole0n/bus-lock"><img src="assets/cards/bus-lock.pl.webp" width="400" alt="Bus Lock: sygnały na oscyloskopie i cztery zamki, które otwierają się po kolei"></a>
 <a href="https://github.com/hapole0n/npz-zmiany-skorne"><img src="assets/cards/npz-zmiany-skorne.pl.webp" width="400" alt="Zmiany skórne: granice między pięcioma klasami przesuwają się z każdą nową cechą"></a>
 <a href="https://github.com/hapole0n/trashdrop"><img src="assets/cards/trashdrop.pl.webp" width="400" alt="TrashDrop: dłoń widziana przez okulary, potem dwa ramiona robota"></a>
-<img src="assets/cards/ddds.pl.webp" width="400" alt="DDDS: radar na laptopie zmienia kolor z niebieskiego na różowy, gdy słychać drona">
+<a href="https://github.com/hapole0n/ddds"><img src="assets/cards/ddds.pl.webp" width="400" alt="DDDS: radar na laptopie zmienia kolor z niebieskiego na różowy, gdy słychać drona"></a>
 </p>
 <!-- cards:end -->
 
-Moja praca inżynierska to <!-- repo:bcm-can-stand -->stanowisko BCM<!-- /repo -->: moduł sterujący nadwoziem z Opla Astry J, jego lampy, przełączniki i dwie magistrale CAN na jednej płycie. Najtrudniej było obudzić moduł bez samochodu. Stanowisko stoi teraz na uczelni i uczą się na nim studenci.
+Moja praca inżynierska to <!-- repo:bcm-can-stand -->[stanowisko BCM](https://github.com/hapole0n/bcm-can-stand)<!-- /repo -->: moduł sterujący nadwoziem z Opla Astry J, jego lampy, przełączniki i dwie magistrale CAN na jednej płycie. Najtrudniej było obudzić moduł bez samochodu. Stanowisko stoi teraz na uczelni i uczą się na nim studenci.
 
-W projekcie <!-- repo:aes128-power-attack -->atak na AES<!-- /repo --> punktem wyjścia jest układ szyfrujący w Verilogu. Z symulacji jego poboru prądu da się obliczyć tajny klucz. Drugi układ, z maskowaniem, ma właśnie temu zapobiec.
+W projekcie <!-- repo:aes128-power-attack -->[atak na AES](https://github.com/hapole0n/aes128-power-attack)<!-- /repo --> punktem wyjścia jest układ szyfrujący w Verilogu. Z symulacji jego poboru prądu da się obliczyć tajny klucz. Drugi układ, z maskowaniem, ma właśnie temu zapobiec.
 
 ## Hackathony w 2026 roku
 
 | Miejsce | Wydarzenie | Miasto | Data | Co zrobiliśmy | Zespół |
 |---|---|---|---|---|---|
-| **2.** z 16 | Detect and Defend | Rzeszów | 6-8.03 | <!-- repo:ddds -->DDDS<!-- /repo -->, mikrofony słyszą drona | Oleh Kropyva, Denys Kril, Karol Skroban |
+| **2.** z 16 | Detect and Defend | Rzeszów | 6-8.03 | <!-- repo:ddds -->[DDDS](https://github.com/hapole0n/ddds)<!-- /repo -->, mikrofony słyszą drona | Oleh Kropyva, Denys Kril, Karol Skroban |
 | udział | EUDIS Defence Hackathon | Kraków | 26-28.03 | DDDS z symulacją mapy | Oleh Kropyva, Denys Kril, Ihor Paukov, Aleks Nowacki |
-| **5.** z 21 | CASSINI, Space for Water | Wrocław | 24-26.04 | Municipal Water Disaster Copilot: gdzie najpierw potrzeba większej retencji ([film](https://www.youtube.com/watch?v=VRYYEZ5DVx0)) | Irrigator: Oleh Kropyva, Dmytro Verheles, Ihor Paukov, Vladyslav Mytrofanov |
+| **5.** z 21 | CASSINI, Space for Water | Wrocław | 24-26.04 | [Municipal Water Disaster Copilot](https://github.com/hapole0n/flood-copilot): gdzie najpierw potrzeba większej retencji ([film](https://www.youtube.com/watch?v=VRYYEZ5DVx0)) | Irrigator: Oleh Kropyva, Dmytro Verheles, Ihor Paukov, Vladyslav Mytrofanov |
 | udział | Hackology II | Lublin | weekend 23.05 | ShelfSight, produkty na zdjęciach półek sklepowych | z Dmytrem Verhelesem |
 | **2.** z 18 | Drone Innovation Hackathon 2, zadanie counter-UAS | Tampere | 9-11.06 | AeroRozum Detect, małe drony wykrywane na filmie | DDDS dołączyło do zespołu AeroRozum: Oleh Kropyva, Dmytro Verheles, Illia Lipsha, Yehor Tereshchenko, Vladyslav Stadnichuk |
 | udział | European Defense Tech Hackathon | Warszawa | 19-21.06 | Wspólna praca z zespołem AeroRozum | z AeroRozum, projekt 3D: Kateryna Zinchuk |
@@ -86,7 +86,7 @@ Kapibara należy do zespołu. Była w Krakowie i we Wrocławiu, wystąpiła w je
 
 <sub>spectrogram.avi: spektrogram dźwięku na żywo. simulation.avi: symulacja mapy, drony na niej są zmyślone.</sub>
 
-DDDS, czyli <!-- repo:ddds -->Distributed Drone Detection System<!-- /repo -->, nasłuchuje małych dronów, które latają nisko. Na żywo pokazaliśmy ten system na laptopie z 4 do 8 zewnętrznymi mikrofonami: sieć neuronowa odróżnia dźwięk drona od wiatru, samochodu i agregatu, system podaje kierunek, a wynik widać na ekranie, na radarze i na mapie. Tanie punkty nasłuchowe, które łączą się ze sobą bez internetu, są dopiero w planach.
+DDDS, czyli <!-- repo:ddds -->[Distributed Drone Detection System](https://github.com/hapole0n/ddds)<!-- /repo -->, nasłuchuje małych dronów, które latają nisko. Na żywo pokazaliśmy ten system na laptopie z 4 do 8 zewnętrznymi mikrofonami: sieć neuronowa odróżnia dźwięk drona od wiatru, samochodu i agregatu, system podaje kierunek, a wynik widać na ekranie, na radarze i na mapie. Tanie punkty nasłuchowe, które łączą się ze sobą bez internetu, są dopiero w planach.
 
 Kod nie jest publiczny, bo to moja własna praca i zachowuję ją dla produktu. Zespół tworzymy we dwóch z Dmytrem Verhelesem. Szukamy ludzi do dźwięku i sieci neuronowych, do płytek drukowanych, do C, C++ i oprogramowania układowego, a także inwestorów: [mail@kropyva.com](mailto:mail@kropyva.com).
 
@@ -136,7 +136,9 @@ PRIvE to koło naukowe elektroniki samochodowej i użytkowej na naszym wydziale,
 | Dane i symulacje | NumPy, scikit-learn, Simulink |
 | Aplikacje i reszta | React, NestJS, PostgreSQL, Docker, GitHub Actions |
 
-## Wszystkie repozytoria
+## Więcej projektów
+
+Kliknięcie otwiera grupę. Ta sama lista ze zdjęciami, wyszukiwarką i filtrem według języka programowania jest w oknie [Projekty](https://hapole0n.github.io/#projects) na mojej stronie.
 
 <!-- projects:start -->
 ### Sprzęt i roboty
