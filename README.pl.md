@@ -88,7 +88,7 @@ Kapibara należy do zespołu. Była w Krakowie i we Wrocławiu, wystąpiła w je
 
 DDDS, czyli <!-- repo:ddds -->[Distributed Drone Detection System](https://github.com/hapole0n/ddds)<!-- /repo -->, nasłuchuje małych dronów, które latają nisko. Na żywo pokazaliśmy ten system na laptopie z 4 do 8 zewnętrznymi mikrofonami: sieć neuronowa odróżnia dźwięk drona od wiatru, samochodu i agregatu, system podaje kierunek, a wynik widać na ekranie, na radarze i na mapie. Tanie punkty nasłuchowe, które łączą się ze sobą bez internetu, są dopiero w planach.
 
-Kod nie jest publiczny, bo to moja własna praca i zachowuję ją dla produktu. Zespół tworzymy we dwóch z Dmytrem Verhelesem. Szukamy ludzi do dźwięku i sieci neuronowych, do płytek drukowanych, do C, C++ i oprogramowania układowego, a także inwestorów: [mail@kropyva.com](mailto:mail@kropyva.com).
+Kod nie jest publiczny, bo to moja własna praca i zachowuję ją dla produktu. W [repozytorium](https://github.com/hapole0n/ddds) są zdjęcia, wyniki i małe demo do nauki, które ma osobny kod. Zespół tworzymy we dwóch z Dmytrem Verhelesem. Szukamy ludzi do dźwięku i sieci neuronowych, do płytek drukowanych, do C, C++ i oprogramowania układowego, a także inwestorów: [mail@kropyva.com](mailto:mail@kropyva.com).
 
 ## Książka i wystąpienia
 
@@ -141,39 +141,55 @@ PRIvE to koło naukowe elektroniki samochodowej i użytkowej na naszym wydziale,
 Kliknięcie otwiera grupę. Ta sama lista ze zdjęciami, wyszukiwarką i filtrem według języka programowania jest w oknie [Projekty](https://hapole0n.github.io/#projects) na mojej stronie.
 
 <!-- projects:start -->
-### Sprzęt i roboty
+<details>
+<summary><b>Projekty z kart, z wynikami</b>, 6 repozytoriów</summary>
 
-| Repozytorium | Co to jest | Wynik |
-|---|---|---|
-| [trashdrop](https://github.com/hapole0n/trashdrop) | Złącz palce w powietrzu, a ramię robota pójdzie za ręką. | 4. miejsce na 20 zespołów, testy: 486 |
-| [motor-control-labs](https://github.com/hapole0n/motor-control-labs) | Silnik prądu stałego, który nie przekracza prędkości. | 100 rad/s w 0,13 s, najwyżej 30 A |
+- [bcm-can-stand](https://github.com/hapole0n/bcm-can-stand): Moduł z samochodu na płycie, lampki i dwie magistrale CAN. *2 magistrale CAN na żywo, 12 lampek, 8 usterek*
+- [aes128-power-attack](https://github.com/hapole0n/aes128-power-attack): Rdzeń szyfrujący zdradza klucz przez pobór mocy. *cały klucz z 500 symulowanych śladów bez szumu (600 przy szumie 2), rdzeń z maską sprawdzony na milionie*
+- [bus-lock](https://github.com/hapole0n/bus-lock): Zamek o czterech poziomach, otwierany przez odczyt napięć. *otwarte 2400 z 2400 losowych zamków, 448 testów*
+- [npz-zmiany-skorne](https://github.com/hapole0n/npz-zmiany-skorne): Pięć typów zmian skórnych rozpoznawanych po teksturze. *43,1% na zbiorze testowym, 33,1% na nieznanym źródle*
+- [trashdrop](https://github.com/hapole0n/trashdrop): Złącz palce w powietrzu, a ramię robota pójdzie za ręką. *4. miejsce na 20 zespołów, testy: 486*
+- [ddds](https://github.com/hapole0n/ddds): Wykrywa małe drony po dźwięku śmigieł. *2. miejsce z 16 w Rzeszowie, 2. miejsce w Tampere*
 
-### AI i dane
+</details>
+<details>
+<summary><b>Sprzęt i roboty</b>, 1 repozytorium</summary>
 
-| Repozytorium | Co to jest | Wynik |
-|---|---|---|
-| [npz-zmiany-skorne](https://github.com/hapole0n/npz-zmiany-skorne) | Pięć rodzajów zmian skórnych rozpoznawanych po teksturze. | 43,1 % na zbiorze testowym, zgadywanie daje 20 % |
-| [npz-tekstury-kylberg](https://github.com/hapole0n/npz-tekstury-kylberg) | Dziesięć materiałów, od ryżu po granit, rozpoznawanych po teksturze. | 10 klas, 1600 obrazów |
+- [a1x-mac-driver](https://github.com/hapole0n/a1x-mac-driver): Ramię robota na Macu, bez ROS, na razie w symulacji. *zatrzymanie 55 ms po wyciągnięciu kabla (symulacja), 279 testów*
 
-### Bezpieczeństwo
+</details>
+<details>
+<summary><b>Uczenie maszynowe i obraz</b>, 2 repozytoria</summary>
 
-| Repozytorium | Co to jest | Wynik |
-|---|---|---|
-| [bus-lock](https://github.com/hapole0n/bus-lock) | Zamek o czterech poziomach, otwierany przez odczyt napięć. | otwarte 2400 z 2400 losowych zamków, 448 testów |
-| [cbsa_2026_docker_lab_pollub](https://github.com/hapole0n/cbsa_2026_docker_lab_pollub) | Laboratorium bezpieczeństwa w Dockerze: cele, skanery, sprawozdanie. | 24 strony sprawozdania |
+- [flood-copilot](https://github.com/hapole0n/flood-copilot): Które miejsce na rzece powinno pierwsze dostać zbiornik. *5. miejsce na 21 zespołów, pierwsze miejsce utrzymuje się w 73 próbach na 100*
+- [npz-tekstury-kylberg](https://github.com/hapole0n/npz-tekstury-kylberg): Dziesięć materiałów rozpoznawanych po teksturze. *98,8% na nowych zdjęciach, 16,7% na drugim zbiorze*
 
-### Własne produkty i narzędzia
+</details>
+<details>
+<summary><b>Elektronika i sygnały</b>, 1 repozytorium</summary>
 
-| Repozytorium | Co to jest | Wynik |
-|---|---|---|
-| [hacknation_2026_bydgoszcz_cebularz_team](https://github.com/hapole0n/hacknation_2026_bydgoszcz_cebularz_team) | KROPKA ustala, kto opublikował adres kryptowalutowy. | solo, HackNation 2026 |
-| [beamer-theme-desktop95](https://github.com/hapole0n/beamer-theme-desktop95) | Motyw LaTeX, który zamienia slajdy w pulpit z 1995 roku. | 47 ikon, trzy silniki LaTeX |
+- [motor-control-labs](https://github.com/hapole0n/motor-control-labs): Silnik prądu stałego, który nie przekracza prędkości. *100 rad/s w 0,13 s, najwyżej 30 A*
 
-### Inne prace ze studiów
+</details>
+<details>
+<summary><b>Bezpieczeństwo</b>, 2 repozytoria</summary>
 
-| Repozytorium | Co to jest | Wynik |
-|---|---|---|
-| [java-swing-games](https://github.com/hapole0n/java-swing-games) | Pięć programów w Javie na jednym pulpicie, każdy umie grać sam. | najkrótsze rozwiązania piętnastki, 40 testów |
+- [hacknation_2026_bydgoszcz_cebularz_team](https://github.com/hapole0n/hacknation_2026_bydgoszcz_cebularz_team): Kto stoi za adresem krypto, z jawnych źródeł. *10 adresów w sprawie demonstracyjnej, 3 z oceną co najmniej 95, 533 testów*
+- [cbsa_2026_docker_lab_pollub](https://github.com/hapole0n/cbsa_2026_docker_lab_pollub): Laboratorium bezpieczeństwa w Dockerze: cele, skanery, sprawozdanie. *24 strony sprawozdania*
+
+</details>
+<details>
+<summary><b>Gry i narzędzia</b>, 1 repozytorium</summary>
+
+- [java-swing-games](https://github.com/hapole0n/java-swing-games): Pięć programów w Javie na jednym pulpicie, każdy umie grać sam. *50,1 % zwykłych tasowań nie ma rozwiązania, 62 testy*
+
+</details>
+<details>
+<summary><b>Projekty graficzne i teksty</b>, 1 repozytorium</summary>
+
+- [beamer-theme-desktop95](https://github.com/hapole0n/beamer-theme-desktop95): Motyw LaTeX, który zamienia slajdy w pulpit z 1995 roku. *53 ikony, 4 zestawy kolorów, trzy silniki LaTeX*
+
+</details>
 <!-- projects:end -->
 
 ## Załoga tego pulpitu

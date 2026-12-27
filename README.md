@@ -88,7 +88,7 @@ The capybara belongs to the team. It was in Kraków and in Wrocław, attended on
 
 DDDS, the <!-- repo:ddds -->[Distributed Drone Detection System](https://github.com/hapole0n/ddds)<!-- /repo -->, listens for small drones that fly low. Shown live so far, on a laptop with 4 to 8 external microphones: a neural network tells the sound of a drone from the wind, a car or a generator, the system gives the direction, and the result is shown on the screen, on a radar and on a map. Cheap listening posts that talk to each other without the internet are planned, not built.
 
-The code is not public: this is my own development and I keep it for the product. The team is Dmytro Verheles and me. We look for people for sound and neural networks, for circuit boards, for C, C++ and firmware, and for investors: [mail@kropyva.com](mailto:mail@kropyva.com).
+The code is not public: this is my own development and I keep it for the product. The [repository](https://github.com/hapole0n/ddds) has photos, results and a small teaching demo with code of its own. The team is Dmytro Verheles and me. We look for people for sound and neural networks, for circuit boards, for C, C++ and firmware, and for investors: [mail@kropyva.com](mailto:mail@kropyva.com).
 
 ## Book and talks
 
@@ -141,39 +141,55 @@ PRIvE is the student research group for automotive and consumer electronics at o
 A click opens a group. The same list with pictures, a search field and a filter by language is in the window [Projects](https://hapole0n.github.io/#projects) of my page.
 
 <!-- projects:start -->
-### Hardware and robots
+<details>
+<summary><b>The projects from the cards, with results</b>, 6 repositories</summary>
 
-| Repository | What it is | Result |
-|---|---|---|
-| [trashdrop](https://github.com/hapole0n/trashdrop) | Pinch the air, and a robot arm follows your hand. | 4th place of 20 teams, 486 tests |
-| [motor-control-labs](https://github.com/hapole0n/motor-control-labs) | A DC motor that starts without passing its speed. | 100 rad/s in 0.13 s, at most 30 A |
+- [bcm-can-stand](https://github.com/hapole0n/bcm-can-stand): A car control module on a board, lamps and two CAN buses. *2 live CAN buses, 12 lamps, 8 faults*
+- [aes128-power-attack](https://github.com/hapole0n/aes128-power-attack): A cipher core gives away its key through its power use. *whole key from 500 simulated traces without noise (600 with noise 2), masked core checked with 1 million*
+- [bus-lock](https://github.com/hapole0n/bus-lock): A lock with four levels, opened by reading voltages. *2,400 of 2,400 random locks opened, 448 tests*
+- [npz-zmiany-skorne](https://github.com/hapole0n/npz-zmiany-skorne): Five types of skin lesions told apart by texture. *43.1% on the test set, 33.1% on an unseen source*
+- [trashdrop](https://github.com/hapole0n/trashdrop): Pinch the air, and a robot arm follows your hand. *4th place of 20 teams, 486 tests*
+- [ddds](https://github.com/hapole0n/ddds): Finds small drones by the sound of their propellers. *2nd of 16 in Rzeszów, 2nd place in Tampere*
 
-### AI and data
+</details>
+<details>
+<summary><b>Hardware and robots</b>, 1 repository</summary>
 
-| Repository | What it is | Result |
-|---|---|---|
-| [npz-zmiany-skorne](https://github.com/hapole0n/npz-zmiany-skorne) | Five kinds of skin lesions told apart by texture. | 43.1 % on the test set, guessing gives 20 % |
-| [npz-tekstury-kylberg](https://github.com/hapole0n/npz-tekstury-kylberg) | Ten materials, from rice to granite, told apart by texture. | 10 classes, 1,600 images |
+- [a1x-mac-driver](https://github.com/hapole0n/a1x-mac-driver): A robot arm on a Mac, without ROS, in simulation so far. *stops 55 ms after the cable is pulled (simulated), 279 tests*
 
-### Security
+</details>
+<details>
+<summary><b>Machine learning and vision</b>, 2 repositories</summary>
 
-| Repository | What it is | Result |
-|---|---|---|
-| [bus-lock](https://github.com/hapole0n/bus-lock) | A lock with four levels, opened by reading voltages. | 2,400 of 2,400 random locks opened, 448 tests |
-| [cbsa_2026_docker_lab_pollub](https://github.com/hapole0n/cbsa_2026_docker_lab_pollub) | A security lab in Docker: targets, scanners, a report. | 24 pages of report |
+- [flood-copilot](https://github.com/hapole0n/flood-copilot): Which place on a river should get flood storage first. *5th place of 21 teams, first place holds in 73 of 100 trials*
+- [npz-tekstury-kylberg](https://github.com/hapole0n/npz-tekstury-kylberg): Ten materials named by their texture. *98.8% on unseen photos, 16.7% on a second dataset*
 
-### My own products and tools
+</details>
+<details>
+<summary><b>Electronics and signals</b>, 1 repository</summary>
 
-| Repository | What it is | Result |
-|---|---|---|
-| [hacknation_2026_bydgoszcz_cebularz_team](https://github.com/hapole0n/hacknation_2026_bydgoszcz_cebularz_team) | KROPKA finds who published a crypto address. | solo, HackNation 2026 |
-| [beamer-theme-desktop95](https://github.com/hapole0n/beamer-theme-desktop95) | A LaTeX theme that turns slides into a desktop from 1995. | 47 icons, three LaTeX engines |
+- [motor-control-labs](https://github.com/hapole0n/motor-control-labs): A DC motor that starts without passing its speed. *100 rad/s in 0.13 s, at most 30 A*
 
-### Other coursework
+</details>
+<details>
+<summary><b>Security</b>, 2 repositories</summary>
 
-| Repository | What it is | Result |
-|---|---|---|
-| [java-swing-games](https://github.com/hapole0n/java-swing-games) | Five Java programs on one desktop, each can play itself. | the shortest solutions of the 15 puzzle, 40 tests |
+- [hacknation_2026_bydgoszcz_cebularz_team](https://github.com/hapole0n/hacknation_2026_bydgoszcz_cebularz_team): Who stands behind a crypto address, from public sources. *10 addresses in the demo case, 3 linked at 95 or more, 533 tests*
+- [cbsa_2026_docker_lab_pollub](https://github.com/hapole0n/cbsa_2026_docker_lab_pollub): A security lab in Docker: targets, scanners, a report. *24 pages of report*
+
+</details>
+<details>
+<summary><b>Games and tools</b>, 1 repository</summary>
+
+- [java-swing-games](https://github.com/hapole0n/java-swing-games): Five Java programs on one desktop, each can play itself. *50.1 % of plain shuffles cannot be solved, 62 tests*
+
+</details>
+<details>
+<summary><b>Design and texts</b>, 1 repository</summary>
+
+- [beamer-theme-desktop95](https://github.com/hapole0n/beamer-theme-desktop95): A LaTeX theme that turns slides into a desktop from 1995. *53 icons, 4 colour schemes, three LaTeX engines*
+
+</details>
 <!-- projects:end -->
 
 ## Staff of this desktop
