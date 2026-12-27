@@ -142,7 +142,7 @@ A click opens a group. The same list with pictures, a search field and a filter 
 
 <!-- projects:start -->
 <details>
-<summary><b>The projects from the cards, with results</b>, 6 repositories</summary>
+<summary><b>The projects from the cards, with results</b> (6)</summary>
 
 - [bcm-can-stand](https://github.com/hapole0n/bcm-can-stand): A car control module on a board, lamps and two CAN buses. *2 live CAN buses, 12 lamps, 8 faults*
 - [aes128-power-attack](https://github.com/hapole0n/aes128-power-attack): A cipher core gives away its key through its power use. *whole key from 500 simulated traces without noise (600 with noise 2), masked core checked with 1 million*
@@ -153,39 +153,39 @@ A click opens a group. The same list with pictures, a search field and a filter 
 
 </details>
 <details>
-<summary><b>Hardware and robots</b>, 1 repository</summary>
+<summary><b>Hardware and robots</b> (1)</summary>
 
 - [a1x-mac-driver](https://github.com/hapole0n/a1x-mac-driver): A robot arm on a Mac, without ROS, in simulation so far. *stops 55 ms after the cable is pulled (simulated), 279 tests*
 
 </details>
 <details>
-<summary><b>Machine learning and vision</b>, 2 repositories</summary>
+<summary><b>Machine learning and vision</b> (2)</summary>
 
 - [flood-copilot](https://github.com/hapole0n/flood-copilot): Which place on a river should get flood storage first. *5th place of 21 teams, first place holds in 73 of 100 trials*
 - [npz-tekstury-kylberg](https://github.com/hapole0n/npz-tekstury-kylberg): Ten materials named by their texture. *98.8% on unseen photos, 16.7% on a second dataset*
 
 </details>
 <details>
-<summary><b>Electronics and signals</b>, 1 repository</summary>
+<summary><b>Electronics and signals</b> (1)</summary>
 
 - [motor-control-labs](https://github.com/hapole0n/motor-control-labs): A DC motor that starts without passing its speed. *100 rad/s in 0.13 s, at most 30 A*
 
 </details>
 <details>
-<summary><b>Security</b>, 2 repositories</summary>
+<summary><b>Security</b> (2)</summary>
 
 - [hacknation_2026_bydgoszcz_cebularz_team](https://github.com/hapole0n/hacknation_2026_bydgoszcz_cebularz_team): Who stands behind a crypto address, from public sources. *10 addresses in the demo case, 3 linked at 95 or more, 533 tests*
 - [cbsa_2026_docker_lab_pollub](https://github.com/hapole0n/cbsa_2026_docker_lab_pollub): A security lab in Docker: targets, scanners, a report. *24 pages of report*
 
 </details>
 <details>
-<summary><b>Games and tools</b>, 1 repository</summary>
+<summary><b>Games and tools</b> (1)</summary>
 
 - [java-swing-games](https://github.com/hapole0n/java-swing-games): Five Java programs on one desktop, each can play itself. *50.1 % of plain shuffles cannot be solved, 62 tests*
 
 </details>
 <details>
-<summary><b>Design and texts</b>, 1 repository</summary>
+<summary><b>Design and texts</b> (1)</summary>
 
 - [beamer-theme-desktop95](https://github.com/hapole0n/beamer-theme-desktop95): A LaTeX theme that turns slides into a desktop from 1995. *53 icons, 4 colour schemes, three LaTeX engines*
 

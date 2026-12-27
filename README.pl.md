@@ -142,7 +142,7 @@ Kliknięcie otwiera grupę. Ta sama lista ze zdjęciami, wyszukiwarką i filtrem
 
 <!-- projects:start -->
 <details>
-<summary><b>Projekty z kart, z wynikami</b>, 6 repozytoriów</summary>
+<summary><b>Projekty z kart, z wynikami</b> (6)</summary>
 
 - [bcm-can-stand](https://github.com/hapole0n/bcm-can-stand): Moduł z samochodu na płycie, lampki i dwie magistrale CAN. *2 magistrale CAN na żywo, 12 lampek, 8 usterek*
 - [aes128-power-attack](https://github.com/hapole0n/aes128-power-attack): Rdzeń szyfrujący zdradza klucz przez pobór mocy. *cały klucz z 500 symulowanych śladów bez szumu (600 przy szumie 2), rdzeń z maską sprawdzony na milionie*
@@ -153,39 +153,39 @@ Kliknięcie otwiera grupę. Ta sama lista ze zdjęciami, wyszukiwarką i filtrem
 
 </details>
 <details>
-<summary><b>Sprzęt i roboty</b>, 1 repozytorium</summary>
+<summary><b>Sprzęt i roboty</b> (1)</summary>
 
 - [a1x-mac-driver](https://github.com/hapole0n/a1x-mac-driver): Ramię robota na Macu, bez ROS, na razie w symulacji. *zatrzymanie 55 ms po wyciągnięciu kabla (symulacja), 279 testów*
 
 </details>
 <details>
-<summary><b>Uczenie maszynowe i obraz</b>, 2 repozytoria</summary>
+<summary><b>Uczenie maszynowe i obraz</b> (2)</summary>
 
 - [flood-copilot](https://github.com/hapole0n/flood-copilot): Które miejsce na rzece powinno pierwsze dostać zbiornik. *5. miejsce na 21 zespołów, pierwsze miejsce utrzymuje się w 73 próbach na 100*
 - [npz-tekstury-kylberg](https://github.com/hapole0n/npz-tekstury-kylberg): Dziesięć materiałów rozpoznawanych po teksturze. *98,8% na nowych zdjęciach, 16,7% na drugim zbiorze*
 
 </details>
 <details>
-<summary><b>Elektronika i sygnały</b>, 1 repozytorium</summary>
+<summary><b>Elektronika i sygnały</b> (1)</summary>
 
 - [motor-control-labs](https://github.com/hapole0n/motor-control-labs): Silnik prądu stałego, który nie przekracza prędkości. *100 rad/s w 0,13 s, najwyżej 30 A*
 
 </details>
 <details>
-<summary><b>Bezpieczeństwo</b>, 2 repozytoria</summary>
+<summary><b>Bezpieczeństwo</b> (2)</summary>
 
 - [hacknation_2026_bydgoszcz_cebularz_team](https://github.com/hapole0n/hacknation_2026_bydgoszcz_cebularz_team): Kto stoi za adresem krypto, z jawnych źródeł. *10 adresów w sprawie demonstracyjnej, 3 z oceną co najmniej 95, 533 testów*
 - [cbsa_2026_docker_lab_pollub](https://github.com/hapole0n/cbsa_2026_docker_lab_pollub): Laboratorium bezpieczeństwa w Dockerze: cele, skanery, sprawozdanie. *24 strony sprawozdania*
 
 </details>
 <details>
-<summary><b>Gry i narzędzia</b>, 1 repozytorium</summary>
+<summary><b>Gry i narzędzia</b> (1)</summary>
 
 - [java-swing-games](https://github.com/hapole0n/java-swing-games): Pięć programów w Javie na jednym pulpicie, każdy umie grać sam. *50,1 % zwykłych tasowań nie ma rozwiązania, 62 testy*
 
 </details>
 <details>
-<summary><b>Projekty graficzne i teksty</b>, 1 repozytorium</summary>
+<summary><b>Projekty graficzne i teksty</b> (1)</summary>
 
 - [beamer-theme-desktop95](https://github.com/hapole0n/beamer-theme-desktop95): Motyw LaTeX, który zamienia slajdy w pulpit z 1995 roku. *53 ikony, 4 zestawy kolorów, trzy silniki LaTeX*
 
