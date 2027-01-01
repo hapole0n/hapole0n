@@ -159,28 +159,36 @@ A click opens a group. The same list with pictures, a search field and a filter 
 
 </details>
 <details>
-<summary><b>Machine learning and vision</b> (4)</summary>
+<summary><b>Machine learning and vision</b> (6)</summary>
 
 - [flood-copilot](https://github.com/hapole0n/flood-copilot): Which place on a river should get flood storage first. *5th place of 21 teams, the best site stays first in 73 of 100 trials*
+- [football-offside](https://github.com/hapole0n/football-offside): The offside line, with its error in centimetres. *0.17 % wrong decisions in 10 000 simulated situations with given boxes*
 - [npz-tekstury-kylberg](https://github.com/hapole0n/npz-tekstury-kylberg): Ten materials named by their texture. *98.8% on unseen photos, 16.7% on a second dataset*
+- [shelfsight](https://github.com/hapole0n/shelfsight): Finds products and gaps on photos of shop shelves. *mAP 94.5 % on 40 synthetic photos*
 - [machine-learning-labs](https://github.com/hapole0n/machine-learning-labs): Six labs measured again, without the lucky split. *100% in the lab, 96.3% over 2000 splits*
 - [sunspots](https://github.com/hapole0n/sunspots): The Sun since 1749, and its next five years. *error 24.6, mean cycle 33.2, a method from 1949 24.8*
 
 </details>
 <details>
-<summary><b>Electronics and signals</b> (5)</summary>
+<summary><b>Electronics and signals</b> (6)</summary>
 
 - [motor-control-labs](https://github.com/hapole0n/motor-control-labs): A DC motor that starts without passing its speed. *100 rad/s in 0.13 s, at most 30 A*
 - [avr-evb-labs](https://github.com/hapole0n/avr-evb-labs): Three programs for an ATmega32, tested on a simulated board. *period right up to 650 kHz instead of 50 kHz, 86 tests*
 - [spark-plug-fem](https://github.com/hapole0n/spark-plug-fem): A spark plug warms up in finite elements. *15.0 kV for a gap of 1 mm, 654 C at the tip (calculated)*
 - [tesla-coil](https://github.com/hapole0n/tesla-coil): One transistor lights a tube without wires. *4.4 kV at 3.2 MHz from 5 V in the simulation, 0.24 % from ngspice*
+- [dsp-labs](https://github.com/hapole0n/dsp-labs): Seven lab reports of 2024, checked by experiment. *39 statements of 2024 checked: 12 right, 11 partly, 16 wrong*
 - [plc-two-tanks](https://github.com/hapole0n/plc-two-tanks): A PLC program from class and two tanks of water. *no overflow with any single lying sensor*
 
 </details>
 <details>
-<summary><b>Buildings and power</b> (1)</summary>
+<summary><b>Buildings and power</b> (6)</summary>
 
 - [electrical-installation-toolkit](https://github.com/hapole0n/electrical-installation-toolkit): What a fault does before the breaker opens. *breaker 17 s, residual current device 22 ms*
+- [accessible-service-centre](https://github.com/hapole0n/accessible-service-centre): Installations of a service centre for everybody. *6 of 35 checks in June, 34 now*
+- [cctv-planner](https://github.com/hapole0n/cctv-planner): Finds places for cameras and shows the blind corners. *blind floor 24.5 to 7.6 m²*
+- [iot-home-lab](https://github.com/hapole0n/iot-home-lab): Finds rules of a smart home that contradict each other. *lamp on for 1 s or 23.5 h*
+- [radio-433-lab](https://github.com/hapole0n/radio-433-lab): One press of a button, 24 bits on the air, one lamp. *95% of the presses at 6.9 dB, first good frame 8.0 dB*
+- [zigbee-button-lab](https://github.com/hapole0n/zigbee-button-lab): A lamp is switched off and a button stops working. *light again after 0.72 s, 4.7 s (one press every 2 s) or never, simulated*
 
 </details>
 <details>
@@ -199,9 +207,10 @@ A click opens a group. The same list with pictures, a search field and a filter 
 
 </details>
 <details>
-<summary><b>Design and texts</b> (2)</summary>
+<summary><b>Design and texts</b> (3)</summary>
 
 - [beamer-theme-desktop95](https://github.com/hapole0n/beamer-theme-desktop95): A LaTeX theme that turns slides into a desktop from 1995. *53 icons, 4 colour schemes, three LaTeX engines*
+- [car-diagnostics-papers](https://github.com/hapole0n/car-diagnostics-papers): Two papers, a talk and a test of one sentence. *drift seen in the fuel trims at 9 %, in the sensor itself at 16 % (simulated)*
 - [desktop95-films](https://github.com/hapole0n/desktop95-films): Films of a 1995 desktop for a README, from one YAML file. *10 s of film in 87 kB, without loss*
 
 </details>

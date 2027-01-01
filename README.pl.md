@@ -159,28 +159,36 @@ Kliknięcie otwiera grupę. Ta sama lista z obrazkami, wyszukiwarką i filtrem w
 
 </details>
 <details>
-<summary><b>Uczenie maszynowe i obraz</b> (4)</summary>
+<summary><b>Uczenie maszynowe i obraz</b> (6)</summary>
 
 - [flood-copilot](https://github.com/hapole0n/flood-copilot): Które miejsce na rzece powinno pierwsze dostać zbiornik. *5. miejsce na 21 zespołów, najlepsze miejsce na rzece zostaje pierwsze w 73 próbach na 100*
+- [football-offside](https://github.com/hapole0n/football-offside): Linia spalonego i jej błąd w centymetrach. *0,17 % błędnych decyzji w 10 000 symulowanych sytuacji przy podanych ramkach*
 - [npz-tekstury-kylberg](https://github.com/hapole0n/npz-tekstury-kylberg): Dziesięć materiałów rozpoznawanych po teksturze. *98,8% na nowych zdjęciach, 16,7% na drugim zbiorze*
+- [shelfsight](https://github.com/hapole0n/shelfsight): Znajduje produkty i puste miejsca na półkach. *mAP 94,5 % na 40 syntetycznych zdjęciach*
 - [machine-learning-labs](https://github.com/hapole0n/machine-learning-labs): Sześć laboratoriów bez szczęśliwego podziału. *100% na zajęciach, 96,3% dla 2000 podziałów*
 - [sunspots](https://github.com/hapole0n/sunspots): Słońce od 1749 roku i jego następne pięć lat. *błąd 24,6, średni cykl 33,2, metoda z 1949 roku 24,8*
 
 </details>
 <details>
-<summary><b>Elektronika i sygnały</b> (5)</summary>
+<summary><b>Elektronika i sygnały</b> (6)</summary>
 
 - [motor-control-labs](https://github.com/hapole0n/motor-control-labs): Silnik prądu stałego, który nie przekracza prędkości. *100 rad/s w 0,13 s, najwyżej 30 A*
 - [avr-evb-labs](https://github.com/hapole0n/avr-evb-labs): Trzy programy na ATmega32 i symulowana płytka do testów. *okres poprawny do 650 kHz zamiast 50 kHz, 86 testów*
 - [spark-plug-fem](https://github.com/hapole0n/spark-plug-fem): Świeca zapłonowa nagrzewa się w obliczeniach. *15,0 kV dla przerwy 1 mm, 654 C na czubku (obliczone)*
 - [tesla-coil](https://github.com/hapole0n/tesla-coil): Jeden tranzystor zapala świetlówkę bez przewodów. *4,4 kV przy 3,2 MHz z 5 V w symulacji, 0,24 % różnicy względem ngspice*
+- [dsp-labs](https://github.com/hapole0n/dsp-labs): Siedem sprawozdań z 2024 roku, sprawdzonych na nowo. *39 stwierdzeń z 2024 roku: 12 dobrych, 11 częściowo, 16 złych*
 - [plc-two-tanks](https://github.com/hapole0n/plc-two-tanks): Program z zajęć i dwa zbiorniki z wodą. *bez przelewu przy jednym dowolnym kłamiącym czujniku*
 
 </details>
 <details>
-<summary><b>Budynki i energia</b> (1)</summary>
+<summary><b>Budynki i energia</b> (6)</summary>
 
 - [electrical-installation-toolkit](https://github.com/hapole0n/electrical-installation-toolkit): Co robi zwarcie, zanim zadziała wyłącznik. *wyłącznik nadprądowy 17 s, różnicowoprądowy 22 ms*
+- [accessible-service-centre](https://github.com/hapole0n/accessible-service-centre): Instalacje centrum obsługi, z którego skorzysta każdy. *6 z 35 wymagań w czerwcu, teraz 34*
+- [cctv-planner](https://github.com/hapole0n/cctv-planner): Szuka miejsc na kamery i pokazuje martwe pola. *martwe pole z 24,5 do 7,6 m²*
+- [iot-home-lab](https://github.com/hapole0n/iot-home-lab): Znajduje reguły domu, które sobie przeczą. *lampa świeci 1 s albo 23,5 h*
+- [radio-433-lab](https://github.com/hapole0n/radio-433-lab): Jedno naciśnięcie, 24 bity w eterze, jedna żarówka. *95% naciśnięć przy 6,9 dB, pierwsza dobra ramka 8,0 dB*
+- [zigbee-button-lab](https://github.com/hapole0n/zigbee-button-lab): Ktoś gasi lampę i przestaje działać przycisk. *światło wraca po 0,72 s, po 4,7 s (naciśnięcie co 2 s) albo wcale, symulacja*
 
 </details>
 <details>
@@ -199,9 +207,10 @@ Kliknięcie otwiera grupę. Ta sama lista z obrazkami, wyszukiwarką i filtrem w
 
 </details>
 <details>
-<summary><b>Projekty graficzne i teksty</b> (2)</summary>
+<summary><b>Projekty graficzne i teksty</b> (3)</summary>
 
 - [beamer-theme-desktop95](https://github.com/hapole0n/beamer-theme-desktop95): Motyw LaTeX, który zamienia slajdy w pulpit z 1995 roku. *53 ikony, 4 zestawy kolorów, trzy silniki LaTeX*
+- [car-diagnostics-papers](https://github.com/hapole0n/car-diagnostics-papers): Dwie prace, prezentacja i test jednego zdania. *usterka widoczna w korektach paliwa przy 9 %, w samym czujniku przy 16 % (symulacja)*
 - [desktop95-films](https://github.com/hapole0n/desktop95-films): Filmy z pulpitem z 1995 roku do README, z jednego pliku. *10 s filmu w 87 kB, bez strat*
 
 </details>
