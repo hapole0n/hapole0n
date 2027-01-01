@@ -138,7 +138,7 @@ PRIvE to koło naukowe elektroniki samochodowej i użytkowej na naszym wydziale,
 
 ## Więcej projektów
 
-Kliknięcie otwiera grupę. Ta sama lista ze zdjęciami, wyszukiwarką i filtrem według języka programowania jest w oknie [Projekty](https://hapole0n.github.io/#projects) na mojej stronie.
+Kliknięcie otwiera grupę. Ta sama lista z obrazkami, wyszukiwarką i filtrem według języka programowania jest w oknie [Projekty](https://hapole0n.github.io/#projects) na mojej stronie.
 
 <!-- projects:start -->
 <details>
