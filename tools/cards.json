@@ -1,8 +1,8 @@
 [
-  {"repo": "bcm-can-stand", "public": false,
+  {"repo": "bcm-can-stand", "public": true,
    "en": "BCM stand: the switches of the stand are pressed, then an oscilloscope shows a CAN frame",
    "pl": "Stanowisko BCM: przełączniki stanowiska, potem ramka CAN na oscyloskopie"},
-  {"repo": "aes128-power-attack", "public": false,
+  {"repo": "aes128-power-attack", "public": true,
    "en": "AES power attack: 256 guesses for a key byte, the right one stands out",
    "pl": "Atak na AES: 256 prób dla jednego bajtu klucza, właściwa się wyróżnia"},
   {"repo": "bus-lock", "public": true,
@@ -14,7 +14,7 @@
   {"repo": "trashdrop", "public": true,
    "en": "TrashDrop: a hand seen through smart glasses, then two robot arms",
    "pl": "TrashDrop: dłoń widziana przez okulary, potem dwa ramiona robota"},
-  {"repo": "ddds", "public": false,
+  {"repo": "ddds", "public": true,
    "en": "DDDS: a radar on a laptop turns from blue to magenta when a drone is heard",
    "pl": "DDDS: radar na laptopie zmienia kolor z niebieskiego na różowy, gdy słychać drona"}
 ]

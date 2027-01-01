@@ -15,26 +15,26 @@ Pulpit u góry to film. Ten na stronie **[hapole0n.github.io](https://hapole0n.g
 
 <!-- cards:start -->
 <p align="center">
-<img src="assets/cards/bcm-can-stand.pl.webp" width="400" alt="Stanowisko BCM: przełączniki stanowiska, potem ramka CAN na oscyloskopie">
-<img src="assets/cards/aes128-power-attack.pl.webp" width="400" alt="Atak na AES: 256 prób dla jednego bajtu klucza, właściwa się wyróżnia">
+<a href="https://github.com/hapole0n/bcm-can-stand"><img src="assets/cards/bcm-can-stand.pl.webp" width="400" alt="Stanowisko BCM: przełączniki stanowiska, potem ramka CAN na oscyloskopie"></a>
+<a href="https://github.com/hapole0n/aes128-power-attack"><img src="assets/cards/aes128-power-attack.pl.webp" width="400" alt="Atak na AES: 256 prób dla jednego bajtu klucza, właściwa się wyróżnia"></a>
 <a href="https://github.com/hapole0n/bus-lock"><img src="assets/cards/bus-lock.pl.webp" width="400" alt="Bus Lock: sygnały na oscyloskopie i cztery zamki, które otwierają się po kolei"></a>
 <a href="https://github.com/hapole0n/npz-zmiany-skorne"><img src="assets/cards/npz-zmiany-skorne.pl.webp" width="400" alt="Zmiany skórne: granice między pięcioma klasami przesuwają się z każdą nową cechą"></a>
 <a href="https://github.com/hapole0n/trashdrop"><img src="assets/cards/trashdrop.pl.webp" width="400" alt="TrashDrop: dłoń widziana przez okulary, potem dwa ramiona robota"></a>
-<img src="assets/cards/ddds.pl.webp" width="400" alt="DDDS: radar na laptopie zmienia kolor z niebieskiego na różowy, gdy słychać drona">
+<a href="https://github.com/hapole0n/ddds"><img src="assets/cards/ddds.pl.webp" width="400" alt="DDDS: radar na laptopie zmienia kolor z niebieskiego na różowy, gdy słychać drona"></a>
 </p>
 <!-- cards:end -->
 
-Moja praca inżynierska to <!-- repo:bcm-can-stand -->stanowisko BCM<!-- /repo -->: moduł sterujący nadwoziem z Opla Astry J, jego lampy, przełączniki i dwie magistrale CAN na jednej płycie. Najtrudniej było obudzić moduł bez samochodu. Stanowisko stoi teraz na uczelni i uczą się na nim studenci.
+Moja praca inżynierska to <!-- repo:bcm-can-stand -->[stanowisko BCM](https://github.com/hapole0n/bcm-can-stand)<!-- /repo -->: moduł sterujący nadwoziem z Opla Astry J, jego lampy, przełączniki i dwie magistrale CAN na jednej płycie. Najtrudniej było obudzić moduł bez samochodu. Stanowisko stoi teraz na uczelni i uczą się na nim studenci.
 
-W projekcie <!-- repo:aes128-power-attack -->atak na AES<!-- /repo --> punktem wyjścia jest układ szyfrujący w Verilogu. Z symulacji jego poboru prądu da się obliczyć tajny klucz. Drugi układ, z maskowaniem, ma właśnie temu zapobiec.
+W projekcie <!-- repo:aes128-power-attack -->[atak na AES](https://github.com/hapole0n/aes128-power-attack)<!-- /repo --> punktem wyjścia jest układ szyfrujący w Verilogu. Z symulacji jego poboru prądu da się obliczyć tajny klucz. Drugi układ, z maskowaniem, ma właśnie temu zapobiec.
 
 ## Hackathony w 2026 roku
 
 | Miejsce | Wydarzenie | Miasto | Data | Co zrobiliśmy | Zespół |
 |---|---|---|---|---|---|
-| **2.** z 16 | Detect and Defend | Rzeszów | 6-8.03 | <!-- repo:ddds -->DDDS<!-- /repo -->, mikrofony słyszą drona | Oleh Kropyva, Denys Kril, Karol Skroban |
+| **2.** z 16 | Detect and Defend | Rzeszów | 6-8.03 | <!-- repo:ddds -->[DDDS](https://github.com/hapole0n/ddds)<!-- /repo -->, mikrofony słyszą drona | Oleh Kropyva, Denys Kril, Karol Skroban |
 | udział | EUDIS Defence Hackathon | Kraków | 26-28.03 | DDDS z symulacją mapy | Oleh Kropyva, Denys Kril, Ihor Paukov, Aleks Nowacki |
-| **5.** z 21 | CASSINI, Space for Water | Wrocław | 24-26.04 | Municipal Water Disaster Copilot: gdzie najpierw potrzeba większej retencji ([film](https://www.youtube.com/watch?v=VRYYEZ5DVx0)) | Irrigator: Oleh Kropyva, Dmytro Verheles, Ihor Paukov, Vladyslav Mytrofanov |
+| **5.** z 21 | CASSINI, Space for Water | Wrocław | 24-26.04 | [Municipal Water Disaster Copilot](https://github.com/hapole0n/flood-copilot): gdzie najpierw potrzeba większej retencji ([film](https://www.youtube.com/watch?v=VRYYEZ5DVx0)) | Irrigator: Oleh Kropyva, Dmytro Verheles, Ihor Paukov, Vladyslav Mytrofanov |
 | udział | Hackology II | Lublin | weekend 23.05 | ShelfSight, produkty na zdjęciach półek sklepowych | z Dmytrem Verhelesem |
 | **2.** z 18 | Drone Innovation Hackathon 2, zadanie counter-UAS | Tampere | 9-11.06 | AeroRozum Detect, małe drony wykrywane na filmie | DDDS dołączyło do zespołu AeroRozum: Oleh Kropyva, Dmytro Verheles, Illia Lipsha, Yehor Tereshchenko, Vladyslav Stadnichuk |
 | udział | European Defense Tech Hackathon | Warszawa | 19-21.06 | Wspólna praca z zespołem AeroRozum | z AeroRozum, projekt 3D: Kateryna Zinchuk |
@@ -86,9 +86,9 @@ Kapibara należy do zespołu. Była w Krakowie i we Wrocławiu, wystąpiła w je
 
 <sub>spectrogram.avi: spektrogram dźwięku na żywo. simulation.avi: symulacja mapy, drony na niej są zmyślone.</sub>
 
-DDDS, czyli <!-- repo:ddds -->Distributed Drone Detection System<!-- /repo -->, nasłuchuje małych dronów, które latają nisko. Na żywo pokazaliśmy ten system na laptopie z 4 do 8 zewnętrznymi mikrofonami: sieć neuronowa odróżnia dźwięk drona od wiatru, samochodu i agregatu, system podaje kierunek, a wynik widać na ekranie, na radarze i na mapie. Tanie punkty nasłuchowe, które łączą się ze sobą bez internetu, są dopiero w planach.
+DDDS, czyli <!-- repo:ddds -->[Distributed Drone Detection System](https://github.com/hapole0n/ddds)<!-- /repo -->, nasłuchuje małych dronów, które latają nisko. Na żywo pokazaliśmy ten system na laptopie z 4 do 8 zewnętrznymi mikrofonami: sieć neuronowa odróżnia dźwięk drona od wiatru, samochodu i agregatu, system podaje kierunek, a wynik widać na ekranie, na radarze i na mapie. Tanie punkty nasłuchowe, które łączą się ze sobą bez internetu, są dopiero w planach.
 
-Kod nie jest publiczny, bo to moja własna praca i zachowuję ją dla produktu. Zespół tworzymy we dwóch z Dmytrem Verhelesem. Szukamy ludzi do dźwięku i sieci neuronowych, do płytek drukowanych, do C, C++ i oprogramowania układowego, a także inwestorów: [mail@kropyva.com](mailto:mail@kropyva.com).
+Kod nie jest publiczny, bo to moja własna praca i zachowuję ją dla produktu. W [repozytorium](https://github.com/hapole0n/ddds) są zdjęcia, wyniki i małe demo do nauki, które ma osobny kod. Zespół tworzymy we dwóch z Dmytrem Verhelesem. Szukamy ludzi do dźwięku i sieci neuronowych, do płytek drukowanych, do C, C++ i oprogramowania układowego, a także inwestorów: [mail@kropyva.com](mailto:mail@kropyva.com).
 
 ## Książka i wystąpienia
 
@@ -136,42 +136,75 @@ PRIvE to koło naukowe elektroniki samochodowej i użytkowej na naszym wydziale,
 | Dane i symulacje | NumPy, scikit-learn, Simulink |
 | Aplikacje i reszta | React, NestJS, PostgreSQL, Docker, GitHub Actions |
 
-## Wszystkie repozytoria
+## Więcej projektów
+
+Kliknięcie otwiera grupę. Ta sama lista z obrazkami, wyszukiwarką i filtrem według języka programowania jest w oknie [Projekty](https://hapole0n.github.io/#projects) na mojej stronie.
 
 <!-- projects:start -->
-### Sprzęt i roboty
+<details>
+<summary><b>Projekty z kart, z wynikami</b> (6)</summary>
 
-| Repozytorium | Co to jest | Wynik |
-|---|---|---|
-| [trashdrop](https://github.com/hapole0n/trashdrop) | Złącz palce w powietrzu, a ramię robota pójdzie za ręką. | 4. miejsce na 20 zespołów, testy: 486 |
-| [motor-control-labs](https://github.com/hapole0n/motor-control-labs) | Silnik prądu stałego, który nie przekracza prędkości. | 100 rad/s w 0,13 s, najwyżej 30 A |
+- [bcm-can-stand](https://github.com/hapole0n/bcm-can-stand): Moduł z samochodu na płycie, lampki i dwie magistrale CAN. *2 magistrale CAN na żywo, 12 lampek, 8 usterek*
+- [aes128-power-attack](https://github.com/hapole0n/aes128-power-attack): Rdzeń szyfrujący zdradza klucz przez pobór mocy. *cały klucz z 500 symulowanych śladów bez szumu (600 przy szumie 2), rdzeń z maską sprawdzony na milionie*
+- [bus-lock](https://github.com/hapole0n/bus-lock): Zamek o czterech poziomach, otwierany przez odczyt napięć. *otwarte 2400 z 2400 losowych zamków, 448 testów*
+- [npz-zmiany-skorne](https://github.com/hapole0n/npz-zmiany-skorne): Pięć typów zmian skórnych rozpoznawanych po teksturze. *43,1% na zbiorze testowym, 33,1% na nieznanym źródle*
+- [trashdrop](https://github.com/hapole0n/trashdrop): Złącz palce w powietrzu, a ramię robota pójdzie za ręką. *4. miejsce na 20 zespołów, testy: 486*
+- [ddds](https://github.com/hapole0n/ddds): Wykrywa małe drony po dźwięku śmigieł. *2. miejsce z 16 w Rzeszowie, 2. miejsce w Tampere*
 
-### AI i dane
+</details>
+<details>
+<summary><b>Sprzęt i roboty</b> (1)</summary>
 
-| Repozytorium | Co to jest | Wynik |
-|---|---|---|
-| [npz-zmiany-skorne](https://github.com/hapole0n/npz-zmiany-skorne) | Pięć rodzajów zmian skórnych rozpoznawanych po teksturze. | 43,1 % na zbiorze testowym, zgadywanie daje 20 % |
-| [npz-tekstury-kylberg](https://github.com/hapole0n/npz-tekstury-kylberg) | Dziesięć materiałów, od ryżu po granit, rozpoznawanych po teksturze. | 10 klas, 1600 obrazów |
+- [a1x-mac-driver](https://github.com/hapole0n/a1x-mac-driver): Ramię robota na Macu, bez ROS, na razie w symulacji. *zatrzymanie 55 ms po wyciągnięciu kabla (symulacja), 279 testów*
 
-### Bezpieczeństwo
+</details>
+<details>
+<summary><b>Uczenie maszynowe i obraz</b> (4)</summary>
 
-| Repozytorium | Co to jest | Wynik |
-|---|---|---|
-| [bus-lock](https://github.com/hapole0n/bus-lock) | Zamek o czterech poziomach, otwierany przez odczyt napięć. | otwarte 2400 z 2400 losowych zamków, 448 testów |
-| [cbsa_2026_docker_lab_pollub](https://github.com/hapole0n/cbsa_2026_docker_lab_pollub) | Laboratorium bezpieczeństwa w Dockerze: cele, skanery, sprawozdanie. | 24 strony sprawozdania |
+- [flood-copilot](https://github.com/hapole0n/flood-copilot): Które miejsce na rzece powinno pierwsze dostać zbiornik. *5. miejsce na 21 zespołów, najlepsze miejsce na rzece zostaje pierwsze w 73 próbach na 100*
+- [npz-tekstury-kylberg](https://github.com/hapole0n/npz-tekstury-kylberg): Dziesięć materiałów rozpoznawanych po teksturze. *98,8% na nowych zdjęciach, 16,7% na drugim zbiorze*
+- [machine-learning-labs](https://github.com/hapole0n/machine-learning-labs): Sześć laboratoriów bez szczęśliwego podziału. *100% na zajęciach, 96,3% dla 2000 podziałów*
+- [sunspots](https://github.com/hapole0n/sunspots): Słońce od 1749 roku i jego następne pięć lat. *błąd 24,6, średni cykl 33,2, metoda z 1949 roku 24,8*
 
-### Własne produkty i narzędzia
+</details>
+<details>
+<summary><b>Elektronika i sygnały</b> (5)</summary>
 
-| Repozytorium | Co to jest | Wynik |
-|---|---|---|
-| [hacknation_2026_bydgoszcz_cebularz_team](https://github.com/hapole0n/hacknation_2026_bydgoszcz_cebularz_team) | KROPKA ustala, kto opublikował adres kryptowalutowy. | solo, HackNation 2026 |
-| [beamer-theme-desktop95](https://github.com/hapole0n/beamer-theme-desktop95) | Motyw LaTeX, który zamienia slajdy w pulpit z 1995 roku. | 53 ikony, 4 zestawy kolorów, trzy silniki LaTeX |
+- [motor-control-labs](https://github.com/hapole0n/motor-control-labs): Silnik prądu stałego, który nie przekracza prędkości. *100 rad/s w 0,13 s, najwyżej 30 A*
+- [avr-evb-labs](https://github.com/hapole0n/avr-evb-labs): Trzy programy na ATmega32 i symulowana płytka do testów. *okres poprawny do 650 kHz zamiast 50 kHz, 86 testów*
+- [spark-plug-fem](https://github.com/hapole0n/spark-plug-fem): Świeca zapłonowa nagrzewa się w obliczeniach. *15,0 kV dla przerwy 1 mm, 654 C na czubku (obliczone)*
+- [tesla-coil](https://github.com/hapole0n/tesla-coil): Jeden tranzystor zapala świetlówkę bez przewodów. *4,4 kV przy 3,2 MHz z 5 V w symulacji, 0,24 % różnicy względem ngspice*
+- [plc-two-tanks](https://github.com/hapole0n/plc-two-tanks): Program z zajęć i dwa zbiorniki z wodą. *bez przelewu przy jednym dowolnym kłamiącym czujniku*
 
-### Inne prace ze studiów
+</details>
+<details>
+<summary><b>Budynki i energia</b> (1)</summary>
 
-| Repozytorium | Co to jest | Wynik |
-|---|---|---|
-| [java-swing-games](https://github.com/hapole0n/java-swing-games) | Pięć programów w Javie na jednym pulpicie, każdy umie grać sam. | 50,1 % zwykłych tasowań nie ma rozwiązania, 62 testy |
+- [electrical-installation-toolkit](https://github.com/hapole0n/electrical-installation-toolkit): Co robi zwarcie, zanim zadziała wyłącznik. *wyłącznik nadprądowy 17 s, różnicowoprądowy 22 ms*
+
+</details>
+<details>
+<summary><b>Bezpieczeństwo</b> (2)</summary>
+
+- [hacknation_2026_bydgoszcz_cebularz_team](https://github.com/hapole0n/hacknation_2026_bydgoszcz_cebularz_team): Kto stoi za adresem krypto, z jawnych źródeł. *10 adresów w sprawie demonstracyjnej, 3 z oceną co najmniej 95, 533 testów*
+- [cbsa_2026_docker_lab_pollub](https://github.com/hapole0n/cbsa_2026_docker_lab_pollub): Podatna maszyna, skaner i 601 wyników. *601 wyników, 55 pewnych w pliku, 12 napraw*
+
+</details>
+<details>
+<summary><b>Gry i narzędzia</b> (3)</summary>
+
+- [petryk](https://github.com/hapole0n/petryk): Pikselowy zając na pasku zadań, który zna swoje imię. *237 z 320 zawołań usłyszanych, 2 fałszywe alarmy w 2 godziny*
+- [telegram-lamp-bot](https://github.com/hapole0n/telegram-lamp-bot): Napisz do lampy na Telegramie. *300 z 300 poleceń z jedną odpowiedzią, gdy zawodziła jedna trzecia zapytań, 306 testów*
+- [java-swing-games](https://github.com/hapole0n/java-swing-games): Pięć programów w Javie na jednym pulpicie, każdy umie grać sam. *50,1 % zwykłych tasowań nie ma rozwiązania, 62 testy*
+
+</details>
+<details>
+<summary><b>Projekty graficzne i teksty</b> (2)</summary>
+
+- [beamer-theme-desktop95](https://github.com/hapole0n/beamer-theme-desktop95): Motyw LaTeX, który zamienia slajdy w pulpit z 1995 roku. *53 ikony, 4 zestawy kolorów, trzy silniki LaTeX*
+- [desktop95-films](https://github.com/hapole0n/desktop95-films): Filmy z pulpitem z 1995 roku do README, z jednego pliku. *10 s filmu w 87 kB, bez strat*
+
+</details>
 <!-- projects:end -->
 
 ## Załoga tego pulpitu
