@@ -153,19 +153,20 @@ Kliknięcie otwiera grupę. Ta sama lista z obrazkami, wyszukiwarką i filtrem w
 
 </details>
 <details>
-<summary><b>Sprzęt i roboty</b> (1)</summary>
+<summary><b>Sprzęt i roboty</b> (2)</summary>
 
 - [a1x-mac-driver](https://github.com/hapole0n/a1x-mac-driver): Ramię robota na Macu, bez ROS, na razie w symulacji. *zatrzymanie 55 ms po wyciągnięciu kabla (symulacja), 279 testów*
+- [shearing-machine-3d](https://github.com/hapole0n/shearing-machine-3d): Nożyce do blachy, które nie mogły ciąć, a teraz mogą. *177 N na rękojeści tnie 1,5 mm aluminium, obliczenie*
 
 </details>
 <details>
 <summary><b>Uczenie maszynowe i obraz</b> (6)</summary>
 
 - [flood-copilot](https://github.com/hapole0n/flood-copilot): Które miejsce na rzece powinno pierwsze dostać zbiornik. *5. miejsce na 21 zespołów, najlepsze miejsce na rzece zostaje pierwsze w 73 próbach na 100*
-- [football-offside](https://github.com/hapole0n/football-offside): Linia spalonego i jej błąd w centymetrach. *0,17 % błędnych decyzji w 10 000 symulowanych sytuacji przy podanych ramkach*
+- [football-offside](https://github.com/hapole0n/football-offside): Linia spalonego i jej błąd w centymetrach. *0,17% błędnych decyzji w 10 000 symulowanych sytuacji przy podanych ramkach*
 - [npz-tekstury-kylberg](https://github.com/hapole0n/npz-tekstury-kylberg): Dziesięć materiałów rozpoznawanych po teksturze. *98,8% na nowych zdjęciach, 16,7% na drugim zbiorze*
-- [shelfsight](https://github.com/hapole0n/shelfsight): Znajduje produkty i puste miejsca na półkach. *mAP 94,5 % na 40 syntetycznych zdjęciach*
-- [machine-learning-labs](https://github.com/hapole0n/machine-learning-labs): Sześć laboratoriów bez szczęśliwego podziału. *100% na zajęciach, 96,3% dla 2000 podziałów*
+- [shelfsight](https://github.com/hapole0n/shelfsight): Znajduje produkty i puste miejsca na półkach. *mAP 94,5% na 40 syntetycznych zdjęciach*
+- [machine-learning-labs](https://github.com/hapole0n/machine-learning-labs): Sześć laboratoriów zmierzonych jeszcze raz, ostrzejszymi testami. *100% na zajęciach, 96,3% dla 2000 podziałów*
 - [sunspots](https://github.com/hapole0n/sunspots): Słońce od 1749 roku i jego następne pięć lat. *błąd 24,6, średni cykl 33,2, metoda z 1949 roku 24,8*
 
 </details>
@@ -175,7 +176,7 @@ Kliknięcie otwiera grupę. Ta sama lista z obrazkami, wyszukiwarką i filtrem w
 - [motor-control-labs](https://github.com/hapole0n/motor-control-labs): Silnik prądu stałego, który nie przekracza prędkości. *100 rad/s w 0,13 s, najwyżej 30 A*
 - [avr-evb-labs](https://github.com/hapole0n/avr-evb-labs): Trzy programy na ATmega32 i symulowana płytka do testów. *okres poprawny do 650 kHz zamiast 50 kHz, 86 testów*
 - [spark-plug-fem](https://github.com/hapole0n/spark-plug-fem): Świeca zapłonowa nagrzewa się w obliczeniach. *15,0 kV dla przerwy 1 mm, 654 C na czubku (obliczone)*
-- [tesla-coil](https://github.com/hapole0n/tesla-coil): Jeden tranzystor zapala świetlówkę bez przewodów. *4,4 kV przy 3,2 MHz z 5 V w symulacji, 0,24 % różnicy względem ngspice*
+- [tesla-coil](https://github.com/hapole0n/tesla-coil): Jeden tranzystor zapala świetlówkę bez przewodów. *4,4 kV przy 3,2 MHz z 5 V w symulacji, 0,24% różnicy względem ngspice*
 - [dsp-labs](https://github.com/hapole0n/dsp-labs): Siedem sprawozdań z 2024 roku, sprawdzonych na nowo. *39 stwierdzeń z 2024 roku: 12 dobrych, 11 częściowo, 16 złych*
 - [plc-two-tanks](https://github.com/hapole0n/plc-two-tanks): Program z zajęć i dwa zbiorniki z wodą. *bez przelewu przy jednym dowolnym kłamiącym czujniku*
 
@@ -199,19 +200,21 @@ Kliknięcie otwiera grupę. Ta sama lista z obrazkami, wyszukiwarką i filtrem w
 
 </details>
 <details>
-<summary><b>Gry i narzędzia</b> (3)</summary>
+<summary><b>Gry i narzędzia</b> (4)</summary>
 
-- [petryk](https://github.com/hapole0n/petryk): Pikselowy zając na pasku zadań, który zna swoje imię. *237 z 320 zawołań usłyszanych, 2 fałszywe alarmy w 2 godziny*
+- [petryk](https://github.com/hapole0n/petryk): Pikselowy zając na pasku zadań, który słyszy swoje imię. *237 z 320 zawołań usłyszanych, 2 fałszywe alarmy w 2 godziny*
 - [telegram-lamp-bot](https://github.com/hapole0n/telegram-lamp-bot): Napisz do lampy na Telegramie. *300 z 300 poleceń z jedną odpowiedzią, gdy zawodziła jedna trzecia zapytań, 306 testów*
-- [java-swing-games](https://github.com/hapole0n/java-swing-games): Pięć programów w Javie na jednym pulpicie, każdy umie grać sam. *50,1 % zwykłych tasowań nie ma rozwiązania, 62 testy*
+- [java-swing-games](https://github.com/hapole0n/java-swing-games): Pięć programów w Javie na jednym pulpicie, każdy umie grać sam. *50,1% zwykłych tasowań nie ma rozwiązania, 62 testy*
+- [readme-check](https://github.com/hapole0n/readme-check): Pokazuje README jak GitHub i znajduje, co jest zepsute. *330 wyników w 49 cudzych repozytoriach, fałszywe alarmy: 3*
 
 </details>
 <details>
-<summary><b>Projekty graficzne i teksty</b> (3)</summary>
+<summary><b>Projekty graficzne i teksty</b> (4)</summary>
 
 - [beamer-theme-desktop95](https://github.com/hapole0n/beamer-theme-desktop95): Motyw LaTeX, który zamienia slajdy w pulpit z 1995 roku. *53 ikony, 4 zestawy kolorów, trzy silniki LaTeX*
-- [car-diagnostics-papers](https://github.com/hapole0n/car-diagnostics-papers): Dwie prace, prezentacja i test jednego zdania. *usterka widoczna w korektach paliwa przy 9 %, w samym czujniku przy 16 % (symulacja)*
+- [car-diagnostics-papers](https://github.com/hapole0n/car-diagnostics-papers): Dwie prace, prezentacja i test jednego zdania. *usterka widoczna w korektach paliwa przy 9%, w samym czujniku przy 16% (symulacja)*
 - [desktop95-films](https://github.com/hapole0n/desktop95-films): Filmy z pulpitem z 1995 roku do README, z jednego pliku. *10 s filmu w 87 kB, bez strat*
+- [desktop95-web](https://github.com/hapole0n/desktop95-web): Pulpit z 1995 roku do przeglądarki, w dwóch plikach. *okno w 19 wierszach HTML-a*
 
 </details>
 <!-- projects:end -->
