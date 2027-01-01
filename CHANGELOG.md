@@ -1,6 +1,6 @@
 # Changelog
 
-## 2.2.0, 2026-12-27
+## 2.2.0, 2027-01-01
 - The list of repositories became a list of groups that open with a click, one line for each project. It is made for about forty of them. The website has the same groups with pictures, a search and a filter by language.
 - The BCM stand, the AES attack and DDDS are public, their cards and names are links now. A link to the flood project in the table of the hackathons.
 - One sentence about what the repository of DDDS shows.
