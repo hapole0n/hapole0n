@@ -159,35 +159,50 @@ A click opens a group. The same list with pictures, a search field and a filter 
 
 </details>
 <details>
-<summary><b>Machine learning and vision</b> (2)</summary>
+<summary><b>Machine learning and vision</b> (4)</summary>
 
-- [flood-copilot](https://github.com/hapole0n/flood-copilot): Which place on a river should get flood storage first. *5th place of 21 teams, first place holds in 73 of 100 trials*
+- [flood-copilot](https://github.com/hapole0n/flood-copilot): Which place on a river should get flood storage first. *5th place of 21 teams, the best site stays first in 73 of 100 trials*
 - [npz-tekstury-kylberg](https://github.com/hapole0n/npz-tekstury-kylberg): Ten materials named by their texture. *98.8% on unseen photos, 16.7% on a second dataset*
+- [machine-learning-labs](https://github.com/hapole0n/machine-learning-labs): Six labs measured again, without the lucky split. *100% in the lab, 96.3% over 2000 splits*
+- [sunspots](https://github.com/hapole0n/sunspots): The Sun since 1749, and its next five years. *error 24.6, mean cycle 33.2, a method from 1949 24.8*
 
 </details>
 <details>
-<summary><b>Electronics and signals</b> (1)</summary>
+<summary><b>Electronics and signals</b> (5)</summary>
 
 - [motor-control-labs](https://github.com/hapole0n/motor-control-labs): A DC motor that starts without passing its speed. *100 rad/s in 0.13 s, at most 30 A*
+- [avr-evb-labs](https://github.com/hapole0n/avr-evb-labs): Three programs for an ATmega32, tested on a simulated board. *period right up to 650 kHz instead of 50 kHz, 86 tests*
+- [spark-plug-fem](https://github.com/hapole0n/spark-plug-fem): A spark plug warms up in finite elements. *15.0 kV for a gap of 1 mm, 654 C at the tip (calculated)*
+- [tesla-coil](https://github.com/hapole0n/tesla-coil): One transistor lights a tube without wires. *4.4 kV at 3.2 MHz from 5 V in the simulation, 0.24 % from ngspice*
+- [plc-two-tanks](https://github.com/hapole0n/plc-two-tanks): A PLC program from class and two tanks of water. *no overflow with any single lying sensor*
+
+</details>
+<details>
+<summary><b>Buildings and power</b> (1)</summary>
+
+- [electrical-installation-toolkit](https://github.com/hapole0n/electrical-installation-toolkit): What a fault does before the breaker opens. *breaker 17 s, residual current device 22 ms*
 
 </details>
 <details>
 <summary><b>Security</b> (2)</summary>
 
 - [hacknation_2026_bydgoszcz_cebularz_team](https://github.com/hapole0n/hacknation_2026_bydgoszcz_cebularz_team): Who stands behind a crypto address, from public sources. *10 addresses in the demo case, 3 linked at 95 or more, 533 tests*
-- [cbsa_2026_docker_lab_pollub](https://github.com/hapole0n/cbsa_2026_docker_lab_pollub): A security lab in Docker: targets, scanners, a report. *24 pages of report*
+- [cbsa_2026_docker_lab_pollub](https://github.com/hapole0n/cbsa_2026_docker_lab_pollub): A vulnerable machine, a scanner and 601 results. *601 results, 55 sure ones in the file, 12 repairs*
 
 </details>
 <details>
-<summary><b>Games and tools</b> (1)</summary>
+<summary><b>Games and tools</b> (3)</summary>
 
+- [petryk](https://github.com/hapole0n/petryk): A pixel hare in the taskbar that hears its name. *237 of 320 calls heard, 2 false alarms in 2 hours*
+- [telegram-lamp-bot](https://github.com/hapole0n/telegram-lamp-bot): Write to a lamp in Telegram. *300 of 300 orders answered once while a third of the requests failed, 306 tests*
 - [java-swing-games](https://github.com/hapole0n/java-swing-games): Five Java programs on one desktop, each can play itself. *50.1 % of plain shuffles cannot be solved, 62 tests*
 
 </details>
 <details>
-<summary><b>Design and texts</b> (1)</summary>
+<summary><b>Design and texts</b> (2)</summary>
 
 - [beamer-theme-desktop95](https://github.com/hapole0n/beamer-theme-desktop95): A LaTeX theme that turns slides into a desktop from 1995. *53 icons, 4 colour schemes, three LaTeX engines*
+- [desktop95-films](https://github.com/hapole0n/desktop95-films): Films of a 1995 desktop for a README, from one YAML file. *10 s of film in 87 kB, without loss*
 
 </details>
 <!-- projects:end -->
