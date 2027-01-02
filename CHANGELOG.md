@@ -3,6 +3,7 @@
 ## 2.2.2, 2027-01-02
 - Under the table of the hackathons stands which part was mine. Exact months for two jobs.
 - Tools: programs for car diagnostics, Simulink and CAD have rows of their own, C++ and Linux were missing.
+- The first lines say that the work in car electronics ran beside the studies.
 
 ## 2.2.1, 2027-01-02
 - "Work" and "What I work with" come right after the cards, the mail address stands in the first lines. In the table of the hackathons "What we built" is the third column, so that a phone shows it.

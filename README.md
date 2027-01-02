@@ -7,7 +7,7 @@ English | [Polski](README.pl.md)
 </picture>
 </a>
 
-I build hardware, robots and the software that runs them. I am a master's student at Lublin University of Technology and I lead the student research group PRIvE. For four years I also repaired car electronics. In 2026 I went to nine hackathons and founded DDDS, a system that finds small drones by their sound.
+I build hardware, robots and the software that runs them. I am a master's student at Lublin University of Technology and I lead the student research group PRIvE. Alongside my studies I repaired car electronics for four years. In 2026 I went to nine hackathons and founded DDDS, a system that finds small drones by their sound.
 
 Mail: [mail@kropyva.com](mailto:mail@kropyva.com)
 

@@ -7,7 +7,7 @@
 </picture>
 </a>
 
-Buduję sprzęt, roboty i oprogramowanie, które nimi steruje. Jestem na studiach magisterskich na Politechnice Lubelskiej i prowadzę koło naukowe PRIvE. Przez cztery lata naprawiałem też elektronikę samochodową. W 2026 roku byłem na dziewięciu hackathonach i założyłem DDDS, system, który znajduje małe drony po dźwięku.
+Buduję sprzęt, roboty i oprogramowanie, które nimi steruje. Jestem na studiach magisterskich na Politechnice Lubelskiej i prowadzę koło naukowe PRIvE. Równolegle ze studiami przez cztery lata naprawiałem elektronikę samochodową. W 2026 roku byłem na dziewięciu hackathonach i założyłem DDDS, system, który znajduje małe drony po dźwięku.
 
 E-mail: [mail@kropyva.com](mailto:mail@kropyva.com)
 
