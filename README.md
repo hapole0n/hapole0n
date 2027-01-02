@@ -61,7 +61,7 @@ The <!-- repo:aes128-power-attack -->[AES attack](https://github.com/hapole0n/ae
 | **2nd** of 16 | Detect and Defend | <!-- repo:ddds -->[DDDS](https://github.com/hapole0n/ddds)<!-- /repo -->, a drone heard by microphones | Rzeszów | 6-8.03 | Oleh Kropyva, Denys Kril, Karol Skroban |
 | took part | EUDIS Defence Hackathon | DDDS, with a simulation of the map | Kraków | 26-28.03 | Oleh Kropyva, Denys Kril, Ihor Paukov, Aleks Nowacki |
 | **5th** of 21 | CASSINI, Space for Water | [Municipal Water Disaster Copilot](https://github.com/hapole0n/flood-copilot): where more flood retention is needed first ([film](https://www.youtube.com/watch?v=VRYYEZ5DVx0)) | Wrocław | 24-26.04 | Irrigator: Oleh Kropyva, Dmytro Verheles, Ihor Paukov, Vladyslav Mytrofanov |
-| took part | Hackology II | [ShelfSight](https://github.com/hapole0n/shelfsight), products on photos of shop shelves | Lublin | weekend of 23.05 | with Dmytro Verheles and others |
+| took part | Hackology II | [ShelfSight](https://github.com/hapole0n/shelfsight), products on photos of shop shelves | Lublin | weekend of 23.05 | Oleh Kropyva, Dmytro Verheles |
 | **2nd** place | Drone Innovation Hackathon 2, counter-UAS challenge | AeroRozum Detect, small drones found on video | Tampere | 9-11.06 | DDDS joined the team AeroRozum: Oleh Kropyva, Dmytro Verheles, Illia Lipsha, Yehor Tereshchenko, Vladyslav Stadnichuk |
 | took part | European Defense Tech Hackathon | Joint work with the team AeroRozum | Warsaw | 19-21.06 | with AeroRozum, 3D design by Kateryna Zinchuk |
 | **4th** of 20 | Alien Bazaar | [TrashDrop](https://github.com/hapole0n/trashdrop), robot arms that sort trash | Warsaw | 25-27.09 | Oleh Kropyva, Dmytro Verheles, Ihor Paukov, Valerii Prykhodzhenko, Vladyslav Mytrofanov |
@@ -112,9 +112,9 @@ The capybara belongs to the team. It was in Kraków and in Wrocław, attended on
 
 <sub>spectrogram.avi: a live spectrogram of the sound. simulation.avi: a simulation of the map, the drones on it are invented.</sub>
 
-DDDS, the <!-- repo:ddds -->[Distributed Drone Detection System](https://github.com/hapole0n/ddds)<!-- /repo -->, listens for small drones that fly low. Shown live so far, on a laptop with 4 to 8 external microphones: a neural network tells the sound of a drone from the wind, a car or a generator, the system gives the direction, and the result is shown on a radar. In Kraków a map ran too, with simulated nodes and drones. Cheap listening posts that talk to each other without the internet are planned, not built.
+DDDS, the <!-- repo:ddds -->[Distributed Drone Detection System](https://github.com/hapole0n/ddds)<!-- /repo -->, listens for small drones that fly low. Shown live so far, on a laptop with 4 to 8 external microphones: a neural network tells the sound of a drone from the wind, a car or a generator, the system gives the direction, and the result is shown on a radar and on a map. In Kraków the nodes and drones on the map were simulated. Cheap listening posts that talk to each other without the internet are planned, not built.
 
-The code is not public: this is my own development and I keep it for the product. The [repository](https://github.com/hapole0n/ddds) has photos, results and a small teaching demo with code of its own. The team is Dmytro Verheles and me. We are looking for people in sound and neural networks, circuit boards and C/C++ firmware, and for investors: [mail@kropyva.com](mailto:mail@kropyva.com).
+DDDS is my idea, and friends come to hackathons with me and help with everything. The code is not public, I keep it for the product. The [repository](https://github.com/hapole0n/ddds) has photos, results and a small teaching demo with code of its own. The team is Dmytro Verheles and me. We are looking for people in sound and neural networks, circuit boards and C/C++ firmware, and for investors: [mail@kropyva.com](mailto:mail@kropyva.com).
 
 ## Book and talks
 
