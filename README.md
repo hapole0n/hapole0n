@@ -92,7 +92,7 @@ The capybara belongs to the team. It was in Kraków and in Wrocław, attended on
 
 <sub>Photos: European Defense Tech Hub (pitch.jpg), CASSINI Hackathon Wrocław (interview.jpg), Ultrahack (2nd_place.jpg). Photos by all three are also in the header. The rest: our teams.</sub>
 
-**In the press:** the faculty on [Rzeszów](https://weii.pollub.pl/aktualnosci/hackathon-okiem-studentow-weii-851.html) and on [Wrocław](https://weii.pollub.pl/aktualnosci/cassini-hackathons-space-for-water-we-wroclawiu-884.html), the [city of Wrocław](https://www.wroclaw.pl/przedsiebiorczy-wroclaw/we-wroclawiu-ruszyl-cassini-hackathon-stworza-innowacyjne-rozwiazania-dla-przyszlosci) with a quote from me (all in Polish).
+**Coverage:** the faculty on [Rzeszów](https://weii.pollub.pl/aktualnosci/hackathon-okiem-studentow-weii-851.html) and on [Wrocław](https://weii.pollub.pl/aktualnosci/cassini-hackathons-space-for-water-we-wroclawiu-884.html), the [city of Wrocław](https://www.wroclaw.pl/przedsiebiorczy-wroclaw/we-wroclawiu-ruszyl-cassini-hackathon-stworza-innowacyjne-rozwiazania-dla-przyszlosci) with a quote from me (all in Polish).
 
 ## DDDS
 
