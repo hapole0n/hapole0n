@@ -40,7 +40,7 @@ The <!-- repo:aes128-power-attack -->[AES attack](https://github.com/hapole0n/ae
 | autumn 2024 | PZL-Świdnik | internship, design work in CATIA |
 | summer 2024 | Volvo Trucks, Kalinówka | internship, board level repair of control units |
 
-**Studies:** engineer's degree, 2022 to 2026, and since March 2026 master's studies in Engineering Applications of Computer Science in Electrical Engineering, both at Lublin University of Technology. Master's thesis: a Galaxea A1X robot arm controlled by a VLM and by a VLA, and a comparison of the two, together with Dmytro Verheles.
+**Studies:** first degree in engineering (inżynier, comparable to a BSc), 2022 to 2026, and since March 2026 master's studies in Engineering Applications of Computer Science in Electrical Engineering, both at Lublin University of Technology. Master's thesis: a Galaxea A1X robot arm controlled by a VLM and by a VLA, and a comparison of the two, together with Dmytro Verheles.
 
 ## What I work with
 
@@ -52,6 +52,7 @@ The <!-- repo:aes128-power-attack -->[AES attack](https://github.com/hapole0n/ae
 | Robots | SO-101 and reBot arms, Snap Spectacles, Galaxea A1X |
 | Data and simulation | NumPy, scikit-learn, Simulink |
 | Web and the rest | React, NestJS, PostgreSQL, Docker, GitHub Actions |
+| Used in coursework | Autodesk Inventor, Siemens S7-1200 with TIA Portal, Vivado, Ansys Maxwell |
 
 ## Hackathons in 2026
 
@@ -60,14 +61,14 @@ The <!-- repo:aes128-power-attack -->[AES attack](https://github.com/hapole0n/ae
 | **2nd** of 16 | Detect and Defend | <!-- repo:ddds -->[DDDS](https://github.com/hapole0n/ddds)<!-- /repo -->, a drone heard by microphones | Rzeszów | 6-8.03 | Oleh Kropyva, Denys Kril, Karol Skroban |
 | took part | EUDIS Defence Hackathon | DDDS, with a simulation of the map | Kraków | 26-28.03 | Oleh Kropyva, Denys Kril, Ihor Paukov, Aleks Nowacki |
 | **5th** of 21 | CASSINI, Space for Water | [Municipal Water Disaster Copilot](https://github.com/hapole0n/flood-copilot): where more flood retention is needed first ([film](https://www.youtube.com/watch?v=VRYYEZ5DVx0)) | Wrocław | 24-26.04 | Irrigator: Oleh Kropyva, Dmytro Verheles, Ihor Paukov, Vladyslav Mytrofanov |
-| took part | Hackology II | ShelfSight, products on photos of shop shelves | Lublin | weekend of 23.05 | with Dmytro Verheles |
-| **2nd** of 18 | Drone Innovation Hackathon 2, counter-UAS challenge | AeroRozum Detect, small drones found on video | Tampere | 9-11.06 | DDDS joined the team AeroRozum: Oleh Kropyva, Dmytro Verheles, Illia Lipsha, Yehor Tereshchenko, Vladyslav Stadnichuk |
+| took part | Hackology II | ShelfSight, products on photos of shop shelves | Lublin | weekend of 23.05 | with Dmytro Verheles and others |
+| **2nd** place | Drone Innovation Hackathon 2, counter-UAS challenge | AeroRozum Detect, small drones found on video | Tampere | 9-11.06 | DDDS joined the team AeroRozum: Oleh Kropyva, Dmytro Verheles, Illia Lipsha, Yehor Tereshchenko, Vladyslav Stadnichuk |
 | took part | European Defense Tech Hackathon | Joint work with the team AeroRozum | Warsaw | 19-21.06 | with AeroRozum, 3D design by Kateryna Zinchuk |
 | **4th** of 20 | Alien Bazaar | [TrashDrop](https://github.com/hapole0n/trashdrop), robot arms that sort trash | Warsaw | 25-27.09 | Oleh Kropyva, Dmytro Verheles, Ihor Paukov, Valerii Prykhodzhenko, Vladyslav Mytrofanov |
 | took part | HackNation | [KROPKA](https://github.com/hapole0n/hacknation_2026_bydgoszcz_cebularz_team), finds who published a crypto address | Bydgoszcz | 21-22.11 | solo |
-| took part | Ho Ho Hack | Agents of online shops that do not give away API keys | Warsaw | 12.12 | with a team |
+| took part | Ho Ho Hack | Protection that keeps the AI agents of online shops from leaking API keys | Warsaw | 12.12 | with a team |
 
-I was the captain of my team every time. In Tampere two teams joined, there I was the captain of DDDS. At HackNation the captain had a team of one and no complaints were filed.
+I was the captain of my team every time. In Tampere two teams joined forces, and I was captain of the DDDS part. At HackNation the captain had a team of one and no complaints were filed.
 
 <p align="center">
 <img src="assets/gallery/01_pitch.webp" width="268" alt="Rzeszów: Oleh with a microphone during the pitch">
@@ -91,7 +92,7 @@ The capybara belongs to the team. It was in Kraków and in Wrocław, attended on
 
 <sub>Photos: European Defense Tech Hub (pitch.jpg), CASSINI Hackathon Wrocław (interview.jpg), Ultrahack (2nd_place.jpg). Photos by all three are also in the header. The rest: our teams.</sub>
 
-**Written about it:** the faculty on [Rzeszów](https://weii.pollub.pl/aktualnosci/hackathon-okiem-studentow-weii-851.html) and on [Wrocław](https://weii.pollub.pl/aktualnosci/cassini-hackathons-space-for-water-we-wroclawiu-884.html), the [city of Wrocław](https://www.wroclaw.pl/przedsiebiorczy-wroclaw/we-wroclawiu-ruszyl-cassini-hackathon-stworza-innowacyjne-rozwiazania-dla-przyszlosci) with a quote from me (all in Polish).
+**In the press:** the faculty on [Rzeszów](https://weii.pollub.pl/aktualnosci/hackathon-okiem-studentow-weii-851.html) and on [Wrocław](https://weii.pollub.pl/aktualnosci/cassini-hackathons-space-for-water-we-wroclawiu-884.html), the [city of Wrocław](https://www.wroclaw.pl/przedsiebiorczy-wroclaw/we-wroclawiu-ruszyl-cassini-hackathon-stworza-innowacyjne-rozwiazania-dla-przyszlosci) with a quote from me (all in Polish).
 
 ## DDDS
 
@@ -111,9 +112,9 @@ The capybara belongs to the team. It was in Kraków and in Wrocław, attended on
 
 <sub>spectrogram.avi: a live spectrogram of the sound. simulation.avi: a simulation of the map, the drones on it are invented.</sub>
 
-DDDS, the <!-- repo:ddds -->[Distributed Drone Detection System](https://github.com/hapole0n/ddds)<!-- /repo -->, listens for small drones that fly low. Shown live so far, on a laptop with 4 to 8 external microphones: a neural network tells the sound of a drone from the wind, a car or a generator, the system gives the direction, and the result is shown on the screen, on a radar and on a map. Cheap listening posts that talk to each other without the internet are planned, not built.
+DDDS, the <!-- repo:ddds -->[Distributed Drone Detection System](https://github.com/hapole0n/ddds)<!-- /repo -->, listens for small drones that fly low. Shown live so far, on a laptop with 4 to 8 external microphones: a neural network tells the sound of a drone from the wind, a car or a generator, the system gives the direction, and the result is shown on a radar. The map has run only with simulated nodes and drones. Cheap listening posts that talk to each other without the internet are planned, not built.
 
-The code is not public: this is my own development and I keep it for the product. The [repository](https://github.com/hapole0n/ddds) has photos, results and a small teaching demo with code of its own. The team is Dmytro Verheles and me. We look for people for sound and neural networks, for circuit boards, for C, C++ and firmware, and for investors: [mail@kropyva.com](mailto:mail@kropyva.com).
+The code is not public: this is my own development and I keep it for the product. The [repository](https://github.com/hapole0n/ddds) has photos, results and a small teaching demo with code of its own. The team is Dmytro Verheles and me. We are looking for people in sound and neural networks, circuit boards and C/C++ firmware, and for investors: [mail@kropyva.com](mailto:mail@kropyva.com).
 
 ## Book and talks
 
@@ -124,7 +125,7 @@ The code is not public: this is my own development and I keep it for the product
 
 - **Chapter, 2025.** S. M. Słupski, O. Kropyva, S. Metelska, V. Yurevich, D. Czerw: *Alternatywna metoda diagnostyczna wykorzystująca moduły pokładowe jako miejsce niezbędnych parametrów eksploatacyjnych w przypadku trudnych usterek w samochodach*. In: *Problemy Współczesnej Inżynierii: wybrane zagadnienia z zakresu elektrotechniki stosowanej*, Lublin: Wydawnictwo KAPRINT, pp. 75-82, ISBN 978-83-943382-4-4 ([record](https://pub.pollub.pl/publication/34833/)). The control units of a car already measure a lot. We read them to find faults that the usual methods miss, on real cars, Ford and Tesla.
 - **Speaker, ENERGETICS trade fair**, Lublin, 18-20.11.2025.
-- **Talk, XV Symposium SNEiI**, Lublin, 10.04.2025: how AI came into car diagnostics, on the example of Launch testers. With Valeryia Yurevich and Sofiia Metelska.
+- **Talk, XV Symposium SNEiI**, Lublin, 10.04.2025: how AI came into car diagnostics, with Launch testers as the example. With Valeryia Yurevich and Sofiia Metelska.
 
 ## PRIvE
 
@@ -134,7 +135,7 @@ The code is not public: this is my own development and I keep it for the product
 <img src="assets/gallery/prive_3.webp" width="268" alt="PRIvE at a car fair in 2023, work at a black Ford">
 </p>
 
-PRIvE is the student research group for automotive and consumer electronics at our faculty, and I have been its president since October 2024 (a member since 2023). I lead the meetings, recruit people, teach car diagnostics and organise trips and trade fairs, where the yellow T-shirt is hard to miss. The faculty [wrote about us](https://weii.pollub.pl/aktualnosci/aktywni-studenci-w-kole-naukowym-elektroniki-samochodowej-i-uzytkowej-prive-619.html) in 2023, in Polish.
+PRIvE is the student research group for automotive and consumer electronics at our faculty, and I have been its president since October 2024 (a member since 2023). I lead the meetings, recruit people, teach car diagnostics and organise trips, also to trade fairs, where the yellow T-shirt is hard to miss. The faculty [wrote about us](https://weii.pollub.pl/aktualnosci/aktywni-studenci-w-kole-naukowym-elektroniki-samochodowej-i-uzytkowej-prive-619.html) in 2023, in Polish.
 
 <sub>Photos: PRIvE, WEiI Politechnika Lubelska.</sub>
 

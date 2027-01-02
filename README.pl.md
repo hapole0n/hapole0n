@@ -7,7 +7,7 @@
 </picture>
 </a>
 
-Buduję sprzęt, roboty i oprogramowanie, które nimi steruje. Studiuję na studiach magisterskich na Politechnice Lubelskiej i prowadzę koło naukowe PRIvE. Przez cztery lata naprawiałem też elektronikę samochodową. W 2026 roku byłem na dziewięciu hackathonach i założyłem DDDS, system, który znajduje małe drony po dźwięku.
+Buduję sprzęt, roboty i oprogramowanie, które nimi steruje. Jestem na studiach magisterskich na Politechnice Lubelskiej i prowadzę koło naukowe PRIvE. Przez cztery lata naprawiałem też elektronikę samochodową. W 2026 roku byłem na dziewięciu hackathonach i założyłem DDDS, system, który znajduje małe drony po dźwięku.
 
 E-mail: [mail@kropyva.com](mailto:mail@kropyva.com)
 
@@ -52,6 +52,7 @@ W projekcie <!-- repo:aes128-power-attack -->[atak na AES](https://github.com/ha
 | Roboty | ramiona SO-101 i reBot, okulary Snap Spectacles, Galaxea A1X |
 | Dane i symulacje | NumPy, scikit-learn, Simulink |
 | Aplikacje i reszta | React, NestJS, PostgreSQL, Docker, GitHub Actions |
+| Używane na zajęciach | Autodesk Inventor, Siemens S7-1200 z TIA Portal, Vivado, Ansys Maxwell |
 
 ## Hackathony w 2026 roku
 
@@ -60,12 +61,12 @@ W projekcie <!-- repo:aes128-power-attack -->[atak na AES](https://github.com/ha
 | **2.** z 16 | Detect and Defend | <!-- repo:ddds -->[DDDS](https://github.com/hapole0n/ddds)<!-- /repo -->, mikrofony słyszą drona | Rzeszów | 6-8.03 | Oleh Kropyva, Denys Kril, Karol Skroban |
 | udział | EUDIS Defence Hackathon | DDDS z symulacją mapy | Kraków | 26-28.03 | Oleh Kropyva, Denys Kril, Ihor Paukov, Aleks Nowacki |
 | **5.** z 21 | CASSINI, Space for Water | [Municipal Water Disaster Copilot](https://github.com/hapole0n/flood-copilot): gdzie najpierw potrzeba większej retencji ([film](https://www.youtube.com/watch?v=VRYYEZ5DVx0)) | Wrocław | 24-26.04 | Irrigator: Oleh Kropyva, Dmytro Verheles, Ihor Paukov, Vladyslav Mytrofanov |
-| udział | Hackology II | ShelfSight, produkty na zdjęciach półek sklepowych | Lublin | weekend 23.05 | z Dmytrem Verhelesem |
-| **2.** z 18 | Drone Innovation Hackathon 2, zadanie counter-UAS | AeroRozum Detect, małe drony wykrywane na filmie | Tampere | 9-11.06 | DDDS dołączyło do zespołu AeroRozum: Oleh Kropyva, Dmytro Verheles, Illia Lipsha, Yehor Tereshchenko, Vladyslav Stadnichuk |
+| udział | Hackology II | ShelfSight, produkty na zdjęciach półek sklepowych | Lublin | weekend 23.05 | z Dmytrem Verhelesem i innymi |
+| **2.** miejsce | Drone Innovation Hackathon 2, zadanie Counter UAS | AeroRozum Detect, małe drony wykrywane na filmie | Tampere | 9-11.06 | DDDS dołączyło do zespołu AeroRozum: Oleh Kropyva, Dmytro Verheles, Illia Lipsha, Yehor Tereshchenko, Vladyslav Stadnichuk |
 | udział | European Defense Tech Hackathon | Wspólna praca z zespołem AeroRozum | Warszawa | 19-21.06 | z AeroRozum, projekt 3D: Kateryna Zinchuk |
 | **4.** z 20 | Alien Bazaar | [TrashDrop](https://github.com/hapole0n/trashdrop), ramiona robotów, które sortują śmieci | Warszawa | 25-27.09 | Oleh Kropyva, Dmytro Verheles, Ihor Paukov, Valerii Prykhodzhenko, Vladyslav Mytrofanov |
 | udział | HackNation | [KROPKA](https://github.com/hapole0n/hacknation_2026_bydgoszcz_cebularz_team), ustala, kto opublikował adres kryptowalutowy | Bydgoszcz | 21-22.11 | solo |
-| udział | Ho Ho Hack | Agenci sklepów internetowych, którzy nie zdradzają kluczy API | Warszawa | 12.12 | z zespołem |
+| udział | Ho Ho Hack | Ochrona, dzięki której agenci AI sklepów internetowych nie zdradzają kluczy API | Warszawa | 12.12 | z zespołem |
 
 Za każdym razem byłem kapitanem swojego zespołu. W Tampere połączyły się dwa zespoły i tam byłem kapitanem DDDS. Na HackNation kapitan miał jednoosobowy zespół i nikt nie złożył skargi.
 
@@ -111,7 +112,7 @@ Kapibara należy do zespołu. Była w Krakowie i we Wrocławiu, wystąpiła w je
 
 <sub>spectrogram.avi: spektrogram dźwięku na żywo. simulation.avi: symulacja mapy, drony na niej są zmyślone.</sub>
 
-DDDS, czyli <!-- repo:ddds -->[Distributed Drone Detection System](https://github.com/hapole0n/ddds)<!-- /repo -->, nasłuchuje małych dronów, które latają nisko. Na żywo pokazaliśmy ten system na laptopie z 4 do 8 zewnętrznymi mikrofonami: sieć neuronowa odróżnia dźwięk drona od wiatru, samochodu i agregatu, system podaje kierunek, a wynik widać na ekranie, na radarze i na mapie. Tanie punkty nasłuchowe, które łączą się ze sobą bez internetu, są dopiero w planach.
+DDDS, czyli <!-- repo:ddds -->[Distributed Drone Detection System](https://github.com/hapole0n/ddds)<!-- /repo -->, nasłuchuje małych dronów, które latają nisko. Na żywo pokazaliśmy ten system na laptopie z 4 do 8 zewnętrznymi mikrofonami: sieć neuronowa odróżnia dźwięk drona od wiatru, samochodu i agregatu, system podaje kierunek, a wynik widać na radarze. Mapę pokazaliśmy tylko z symulowanymi węzłami i dronami. Tanie punkty nasłuchowe, które łączą się ze sobą bez internetu, są dopiero w planach.
 
 Kod nie jest publiczny, bo to moja własna praca i zachowuję ją dla produktu. W [repozytorium](https://github.com/hapole0n/ddds) są zdjęcia, wyniki i małe demo do nauki, które ma osobny kod. Zespół tworzymy we dwóch z Dmytrem Verhelesem. Szukamy ludzi do dźwięku i sieci neuronowych, do płytek drukowanych, do C, C++ i oprogramowania układowego, a także inwestorów: [mail@kropyva.com](mailto:mail@kropyva.com).
 
@@ -134,7 +135,7 @@ Kod nie jest publiczny, bo to moja własna praca i zachowuję ją dla produktu. 
 <img src="assets/gallery/prive_3.webp" width="268" alt="PRIvE na targach motoryzacyjnych w 2023 roku, praca przy czarnym Fordzie">
 </p>
 
-PRIvE to koło naukowe elektroniki samochodowej i użytkowej na naszym wydziale, a ja jestem jego prezesem od października 2024 (członkiem od 2023). Prowadzę spotkania, zapraszam nowe osoby, uczę diagnostyki samochodów i organizuję wyjazdy oraz targi, na których trudno przeoczyć nasze żółte koszulki. W 2023 roku [napisał o nas wydział](https://weii.pollub.pl/aktualnosci/aktywni-studenci-w-kole-naukowym-elektroniki-samochodowej-i-uzytkowej-prive-619.html).
+PRIvE to koło naukowe elektroniki samochodowej i użytkowej na naszym wydziale, a ja jestem jego prezesem od października 2024 (członkiem od 2023). Prowadzę spotkania, zapraszam nowe osoby, uczę diagnostyki samochodów i organizuję wyjazdy, także na targi, na których trudno przeoczyć nasze żółte koszulki. W 2023 roku [napisał o nas wydział](https://weii.pollub.pl/aktualnosci/aktywni-studenci-w-kole-naukowym-elektroniki-samochodowej-i-uzytkowej-prive-619.html).
 
 <sub>Zdjęcia: PRIvE, WEiI Politechnika Lubelska.</sub>
 
