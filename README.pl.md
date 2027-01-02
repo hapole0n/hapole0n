@@ -61,7 +61,7 @@ W projekcie <!-- repo:aes128-power-attack -->[atak na AES](https://github.com/ha
 | **2.** z 16 | Detect and Defend | <!-- repo:ddds -->[DDDS](https://github.com/hapole0n/ddds)<!-- /repo -->, mikrofony słyszą drona | Rzeszów | 6-8.03 | Oleh Kropyva, Denys Kril, Karol Skroban |
 | udział | EUDIS Defence Hackathon | DDDS z symulacją mapy | Kraków | 26-28.03 | Oleh Kropyva, Denys Kril, Ihor Paukov, Aleks Nowacki |
 | **5.** z 21 | CASSINI, Space for Water | [Municipal Water Disaster Copilot](https://github.com/hapole0n/flood-copilot): gdzie najpierw potrzeba większej retencji ([film](https://www.youtube.com/watch?v=VRYYEZ5DVx0)) | Wrocław | 24-26.04 | Irrigator: Oleh Kropyva, Dmytro Verheles, Ihor Paukov, Vladyslav Mytrofanov |
-| udział | Hackology II | ShelfSight, produkty na zdjęciach półek sklepowych | Lublin | weekend 23.05 | z Dmytrem Verhelesem i innymi |
+| udział | Hackology II | <!-- repo:shelfsight -->ShelfSight<!-- /repo -->, produkty na zdjęciach półek sklepowych | Lublin | weekend 23.05 | z Dmytrem Verhelesem i innymi |
 | **2.** miejsce | Drone Innovation Hackathon 2, zadanie Counter UAS | AeroRozum Detect, małe drony wykrywane na filmie | Tampere | 9-11.06 | DDDS dołączyło do zespołu AeroRozum: Oleh Kropyva, Dmytro Verheles, Illia Lipsha, Yehor Tereshchenko, Vladyslav Stadnichuk |
 | udział | European Defense Tech Hackathon | Wspólna praca z zespołem AeroRozum | Warszawa | 19-21.06 | z AeroRozum, projekt 3D: Kateryna Zinchuk |
 | **4.** z 20 | Alien Bazaar | [TrashDrop](https://github.com/hapole0n/trashdrop), ramiona robotów, które sortują śmieci | Warszawa | 25-27.09 | Oleh Kropyva, Dmytro Verheles, Ihor Paukov, Valerii Prykhodzhenko, Vladyslav Mytrofanov |

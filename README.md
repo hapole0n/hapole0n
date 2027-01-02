@@ -61,7 +61,7 @@ The <!-- repo:aes128-power-attack -->[AES attack](https://github.com/hapole0n/ae
 | **2nd** of 16 | Detect and Defend | <!-- repo:ddds -->[DDDS](https://github.com/hapole0n/ddds)<!-- /repo -->, a drone heard by microphones | Rzeszów | 6-8.03 | Oleh Kropyva, Denys Kril, Karol Skroban |
 | took part | EUDIS Defence Hackathon | DDDS, with a simulation of the map | Kraków | 26-28.03 | Oleh Kropyva, Denys Kril, Ihor Paukov, Aleks Nowacki |
 | **5th** of 21 | CASSINI, Space for Water | [Municipal Water Disaster Copilot](https://github.com/hapole0n/flood-copilot): where more flood retention is needed first ([film](https://www.youtube.com/watch?v=VRYYEZ5DVx0)) | Wrocław | 24-26.04 | Irrigator: Oleh Kropyva, Dmytro Verheles, Ihor Paukov, Vladyslav Mytrofanov |
-| took part | Hackology II | ShelfSight, products on photos of shop shelves | Lublin | weekend of 23.05 | with Dmytro Verheles and others |
+| took part | Hackology II | <!-- repo:shelfsight -->ShelfSight<!-- /repo -->, products on photos of shop shelves | Lublin | weekend of 23.05 | with Dmytro Verheles and others |
 | **2nd** place | Drone Innovation Hackathon 2, counter-UAS challenge | AeroRozum Detect, small drones found on video | Tampere | 9-11.06 | DDDS joined the team AeroRozum: Oleh Kropyva, Dmytro Verheles, Illia Lipsha, Yehor Tereshchenko, Vladyslav Stadnichuk |
 | took part | European Defense Tech Hackathon | Joint work with the team AeroRozum | Warsaw | 19-21.06 | with AeroRozum, 3D design by Kateryna Zinchuk |
 | **4th** of 20 | Alien Bazaar | [TrashDrop](https://github.com/hapole0n/trashdrop), robot arms that sort trash | Warsaw | 25-27.09 | Oleh Kropyva, Dmytro Verheles, Ihor Paukov, Valerii Prykhodzhenko, Vladyslav Mytrofanov |
