@@ -9,6 +9,8 @@ English | [Polski](README.pl.md)
 
 I build hardware, robots and the software that runs them. I am a master's student at Lublin University of Technology and I lead the student research group PRIvE. For four years I also repaired car electronics. In 2026 I went to nine hackathons and founded DDDS, a system that finds small drones by their sound.
 
+Mail: [mail@kropyva.com](mailto:mail@kropyva.com)
+
 The desktop above is a film. The one on **[hapole0n.github.io](https://hapole0n.github.io)** works: type a secret and watch a power attack read it back, drive a motor, look for a drone with four microphones, move a robot arm.
 
 ## Start here
@@ -28,19 +30,42 @@ The <!-- repo:bcm-can-stand -->[BCM stand](https://github.com/hapole0n/bcm-can-s
 
 The <!-- repo:aes128-power-attack -->[AES attack](https://github.com/hapole0n/aes128-power-attack)<!-- /repo --> starts from a cipher core in Verilog. Its simulated power use is enough to calculate the secret key. A second, masked core is there to stop exactly this.
 
+## Work
+
+| When | Where | What I did |
+|---|---|---|
+| 10.2022 to 10.2026 | SAHIB, Lublin | part-time, diagnostics and repair of car electronics |
+| summer 2026 | Toyota Auto Park, Lublin | diagnostics and repair of car electrics, hybrids |
+| summer 2025 | CRH Żagiel Auto (Škoda), Lublin | internship in the workshop of a dealer |
+| autumn 2024 | PZL-Świdnik | internship, design work in CATIA |
+| summer 2024 | Volvo Trucks, Kalinówka | internship, board level repair of control units |
+
+**Studies:** engineer's degree, 2022 to 2026, and since March 2026 master's studies in Engineering Applications of Computer Science in Electrical Engineering, both at Lublin University of Technology. Master's thesis: a Galaxea A1X robot arm controlled by a VLM and by a VLA, and a comparison of the two, together with Dmytro Verheles.
+
+## What I work with
+
+| | |
+|---|---|
+| Languages | Python, C, C#, Java, TypeScript, Verilog, MATLAB, LaTeX |
+| Buses | CAN, GMLAN, UART, SPI, Modbus RTU |
+| Boards and tools | Raspberry Pi 5, TI LaunchPad (C2000), AVR, oscilloscope, Launch testers |
+| Robots | SO-101 and reBot arms, Snap Spectacles, Galaxea A1X |
+| Data and simulation | NumPy, scikit-learn, Simulink |
+| Web and the rest | React, NestJS, PostgreSQL, Docker, GitHub Actions |
+
 ## Hackathons in 2026
 
-| Place | Event | City | Date | What we built | Team |
+| Place | Event | What we built | City | Date | Team |
 |---|---|---|---|---|---|
-| **2nd** of 16 | Detect and Defend | Rzeszów | 6-8.03 | <!-- repo:ddds -->[DDDS](https://github.com/hapole0n/ddds)<!-- /repo -->, a drone heard by microphones | Oleh Kropyva, Denys Kril, Karol Skroban |
-| took part | EUDIS Defence Hackathon | Kraków | 26-28.03 | DDDS, with a simulation of the map | Oleh Kropyva, Denys Kril, Ihor Paukov, Aleks Nowacki |
-| **5th** of 21 | CASSINI, Space for Water | Wrocław | 24-26.04 | [Municipal Water Disaster Copilot](https://github.com/hapole0n/flood-copilot): where more flood retention is needed first ([film](https://www.youtube.com/watch?v=VRYYEZ5DVx0)) | Irrigator: Oleh Kropyva, Dmytro Verheles, Ihor Paukov, Vladyslav Mytrofanov |
-| took part | Hackology II | Lublin | weekend of 23.05 | ShelfSight, products on photos of shop shelves | with Dmytro Verheles |
-| **2nd** of 18 | Drone Innovation Hackathon 2, counter-UAS challenge | Tampere | 9-11.06 | AeroRozum Detect, small drones found on video | DDDS joined the team AeroRozum: Oleh Kropyva, Dmytro Verheles, Illia Lipsha, Yehor Tereshchenko, Vladyslav Stadnichuk |
-| took part | European Defense Tech Hackathon | Warsaw | 19-21.06 | Joint work with the team AeroRozum | with AeroRozum, 3D design by Kateryna Zinchuk |
-| **4th** of 20 | Alien Bazaar | Warsaw | 25-27.09 | [TrashDrop](https://github.com/hapole0n/trashdrop), robot arms that sort trash | Oleh Kropyva, Dmytro Verheles, Ihor Paukov, Valerii Prykhodzhenko, Vladyslav Mytrofanov |
-| took part | HackNation | Bydgoszcz | 21-22.11 | [KROPKA](https://github.com/hapole0n/hacknation_2026_bydgoszcz_cebularz_team), finds who published a crypto address | solo |
-| took part | Ho Ho Hack | Warsaw | 12.12 | Agents of online shops that do not give away API keys | with a team |
+| **2nd** of 16 | Detect and Defend | <!-- repo:ddds -->[DDDS](https://github.com/hapole0n/ddds)<!-- /repo -->, a drone heard by microphones | Rzeszów | 6-8.03 | Oleh Kropyva, Denys Kril, Karol Skroban |
+| took part | EUDIS Defence Hackathon | DDDS, with a simulation of the map | Kraków | 26-28.03 | Oleh Kropyva, Denys Kril, Ihor Paukov, Aleks Nowacki |
+| **5th** of 21 | CASSINI, Space for Water | [Municipal Water Disaster Copilot](https://github.com/hapole0n/flood-copilot): where more flood retention is needed first ([film](https://www.youtube.com/watch?v=VRYYEZ5DVx0)) | Wrocław | 24-26.04 | Irrigator: Oleh Kropyva, Dmytro Verheles, Ihor Paukov, Vladyslav Mytrofanov |
+| took part | Hackology II | ShelfSight, products on photos of shop shelves | Lublin | weekend of 23.05 | with Dmytro Verheles |
+| **2nd** of 18 | Drone Innovation Hackathon 2, counter-UAS challenge | AeroRozum Detect, small drones found on video | Tampere | 9-11.06 | DDDS joined the team AeroRozum: Oleh Kropyva, Dmytro Verheles, Illia Lipsha, Yehor Tereshchenko, Vladyslav Stadnichuk |
+| took part | European Defense Tech Hackathon | Joint work with the team AeroRozum | Warsaw | 19-21.06 | with AeroRozum, 3D design by Kateryna Zinchuk |
+| **4th** of 20 | Alien Bazaar | [TrashDrop](https://github.com/hapole0n/trashdrop), robot arms that sort trash | Warsaw | 25-27.09 | Oleh Kropyva, Dmytro Verheles, Ihor Paukov, Valerii Prykhodzhenko, Vladyslav Mytrofanov |
+| took part | HackNation | [KROPKA](https://github.com/hapole0n/hacknation_2026_bydgoszcz_cebularz_team), finds who published a crypto address | Bydgoszcz | 21-22.11 | solo |
+| took part | Ho Ho Hack | Agents of online shops that do not give away API keys | Warsaw | 12.12 | with a team |
 
 I was the captain of my team every time. In Tampere two teams joined, there I was the captain of DDDS. At HackNation the captain had a team of one and no complaints were filed.
 
@@ -112,29 +137,6 @@ The code is not public: this is my own development and I keep it for the product
 PRIvE is the student research group for automotive and consumer electronics at our faculty, and I have been its president since October 2024 (a member since 2023). I lead the meetings, recruit people, teach car diagnostics and organise trips and trade fairs, where the yellow T-shirt is hard to miss. The faculty [wrote about us](https://weii.pollub.pl/aktualnosci/aktywni-studenci-w-kole-naukowym-elektroniki-samochodowej-i-uzytkowej-prive-619.html) in 2023, in Polish.
 
 <sub>Photos: PRIvE, WEiI Politechnika Lubelska.</sub>
-
-## Work
-
-| When | Where | What I did |
-|---|---|---|
-| 10.2022 to 10.2026 | SAHIB, Lublin | part-time, diagnostics and repair of car electronics |
-| summer 2026 | Toyota Auto Park, Lublin | diagnostics and repair of car electrics, hybrids |
-| summer 2025 | CRH Żagiel Auto (Škoda), Lublin | internship in the workshop of a dealer |
-| autumn 2024 | PZL-Świdnik | internship, design work in CATIA |
-| summer 2024 | Volvo Trucks, Kalinówka | internship, board level repair of control units |
-
-**Studies:** engineer's degree, 2022 to 2026, and since March 2026 master's studies in Engineering Applications of Computer Science in Electrical Engineering, both at Lublin University of Technology. Master's thesis: a Galaxea A1X robot arm controlled by a VLM and by a VLA, and a comparison of the two, together with Dmytro Verheles.
-
-## What I work with
-
-| | |
-|---|---|
-| Languages | Python, C, C#, Java, TypeScript, Verilog, MATLAB, LaTeX |
-| Buses | CAN, GMLAN, UART, SPI, Modbus RTU |
-| Boards and tools | Raspberry Pi 5, TI LaunchPad (C2000), AVR, oscilloscope, Launch testers |
-| Robots | SO-101 and reBot arms, Snap Spectacles, Galaxea A1X |
-| Data and simulation | NumPy, scikit-learn, Simulink |
-| Web and the rest | React, NestJS, PostgreSQL, Docker, GitHub Actions |
 
 ## More projects
 

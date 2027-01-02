@@ -9,6 +9,8 @@
 
 Buduję sprzęt, roboty i oprogramowanie, które nimi steruje. Studiuję na studiach magisterskich na Politechnice Lubelskiej i prowadzę koło naukowe PRIvE. Przez cztery lata naprawiałem też elektronikę samochodową. W 2026 roku byłem na dziewięciu hackathonach i założyłem DDDS, system, który znajduje małe drony po dźwięku.
 
+E-mail: [mail@kropyva.com](mailto:mail@kropyva.com)
+
 Pulpit u góry to film. Ten na stronie **[hapole0n.github.io](https://hapole0n.github.io)** działa: można wpisać sekret i patrzeć, jak atak odczytuje go z poboru prądu, sterować silnikiem, szukać drona czterema mikrofonami i ruszać ramieniem robota.
 
 ## Na początek
@@ -28,19 +30,42 @@ Moja praca inżynierska to <!-- repo:bcm-can-stand -->[stanowisko BCM](https://g
 
 W projekcie <!-- repo:aes128-power-attack -->[atak na AES](https://github.com/hapole0n/aes128-power-attack)<!-- /repo --> punktem wyjścia jest układ szyfrujący w Verilogu. Z symulacji jego poboru prądu da się obliczyć tajny klucz. Drugi układ, z maskowaniem, ma właśnie temu zapobiec.
 
+## Praca
+
+| Kiedy | Gdzie | Co robiłem |
+|---|---|---|
+| 10.2022 do 10.2026 | SAHIB, Lublin | w niepełnym wymiarze godzin, diagnostyka i naprawa elektroniki samochodowej |
+| lato 2026 | Toyota Auto Park, Lublin | diagnostyka i naprawa instalacji elektrycznych w samochodach, także w hybrydach |
+| lato 2025 | CRH Żagiel Auto (Škoda), Lublin | praktyka w warsztacie dealera |
+| jesień 2024 | PZL-Świdnik | praktyka, projektowanie w CATIA |
+| lato 2024 | Volvo Trucks, Kalinówka | praktyka, naprawa płytek elektronicznych w sterownikach |
+
+**Studia:** inżynierskie od 2022 do 2026 roku, a od marca 2026 magisterskie na specjalności Inżynierskie Zastosowania Informatyki w Elektrotechnice, jedne i drugie na Politechnice Lubelskiej. Praca magisterska: ramię Galaxea A1X sterowane przez VLM i przez VLA oraz porównanie obu sposobów, wspólnie z Dmytrem Verhelesem.
+
+## Z czym pracuję
+
+| | |
+|---|---|
+| Języki | Python, C, C#, Java, TypeScript, Verilog, MATLAB, LaTeX |
+| Magistrale | CAN, GMLAN, UART, SPI, Modbus RTU |
+| Płytki i narzędzia | Raspberry Pi 5, TI LaunchPad (C2000), AVR, oscyloskop, testery Launch |
+| Roboty | ramiona SO-101 i reBot, okulary Snap Spectacles, Galaxea A1X |
+| Dane i symulacje | NumPy, scikit-learn, Simulink |
+| Aplikacje i reszta | React, NestJS, PostgreSQL, Docker, GitHub Actions |
+
 ## Hackathony w 2026 roku
 
-| Miejsce | Wydarzenie | Miasto | Data | Co zrobiliśmy | Zespół |
+| Miejsce | Wydarzenie | Co zrobiliśmy | Miasto | Data | Zespół |
 |---|---|---|---|---|---|
-| **2.** z 16 | Detect and Defend | Rzeszów | 6-8.03 | <!-- repo:ddds -->[DDDS](https://github.com/hapole0n/ddds)<!-- /repo -->, mikrofony słyszą drona | Oleh Kropyva, Denys Kril, Karol Skroban |
-| udział | EUDIS Defence Hackathon | Kraków | 26-28.03 | DDDS z symulacją mapy | Oleh Kropyva, Denys Kril, Ihor Paukov, Aleks Nowacki |
-| **5.** z 21 | CASSINI, Space for Water | Wrocław | 24-26.04 | [Municipal Water Disaster Copilot](https://github.com/hapole0n/flood-copilot): gdzie najpierw potrzeba większej retencji ([film](https://www.youtube.com/watch?v=VRYYEZ5DVx0)) | Irrigator: Oleh Kropyva, Dmytro Verheles, Ihor Paukov, Vladyslav Mytrofanov |
-| udział | Hackology II | Lublin | weekend 23.05 | ShelfSight, produkty na zdjęciach półek sklepowych | z Dmytrem Verhelesem |
-| **2.** z 18 | Drone Innovation Hackathon 2, zadanie counter-UAS | Tampere | 9-11.06 | AeroRozum Detect, małe drony wykrywane na filmie | DDDS dołączyło do zespołu AeroRozum: Oleh Kropyva, Dmytro Verheles, Illia Lipsha, Yehor Tereshchenko, Vladyslav Stadnichuk |
-| udział | European Defense Tech Hackathon | Warszawa | 19-21.06 | Wspólna praca z zespołem AeroRozum | z AeroRozum, projekt 3D: Kateryna Zinchuk |
-| **4.** z 20 | Alien Bazaar | Warszawa | 25-27.09 | [TrashDrop](https://github.com/hapole0n/trashdrop), ramiona robotów, które sortują śmieci | Oleh Kropyva, Dmytro Verheles, Ihor Paukov, Valerii Prykhodzhenko, Vladyslav Mytrofanov |
-| udział | HackNation | Bydgoszcz | 21-22.11 | [KROPKA](https://github.com/hapole0n/hacknation_2026_bydgoszcz_cebularz_team), ustala, kto opublikował adres kryptowalutowy | solo |
-| udział | Ho Ho Hack | Warszawa | 12.12 | Agenci sklepów internetowych, którzy nie zdradzają kluczy API | z zespołem |
+| **2.** z 16 | Detect and Defend | <!-- repo:ddds -->[DDDS](https://github.com/hapole0n/ddds)<!-- /repo -->, mikrofony słyszą drona | Rzeszów | 6-8.03 | Oleh Kropyva, Denys Kril, Karol Skroban |
+| udział | EUDIS Defence Hackathon | DDDS z symulacją mapy | Kraków | 26-28.03 | Oleh Kropyva, Denys Kril, Ihor Paukov, Aleks Nowacki |
+| **5.** z 21 | CASSINI, Space for Water | [Municipal Water Disaster Copilot](https://github.com/hapole0n/flood-copilot): gdzie najpierw potrzeba większej retencji ([film](https://www.youtube.com/watch?v=VRYYEZ5DVx0)) | Wrocław | 24-26.04 | Irrigator: Oleh Kropyva, Dmytro Verheles, Ihor Paukov, Vladyslav Mytrofanov |
+| udział | Hackology II | ShelfSight, produkty na zdjęciach półek sklepowych | Lublin | weekend 23.05 | z Dmytrem Verhelesem |
+| **2.** z 18 | Drone Innovation Hackathon 2, zadanie counter-UAS | AeroRozum Detect, małe drony wykrywane na filmie | Tampere | 9-11.06 | DDDS dołączyło do zespołu AeroRozum: Oleh Kropyva, Dmytro Verheles, Illia Lipsha, Yehor Tereshchenko, Vladyslav Stadnichuk |
+| udział | European Defense Tech Hackathon | Wspólna praca z zespołem AeroRozum | Warszawa | 19-21.06 | z AeroRozum, projekt 3D: Kateryna Zinchuk |
+| **4.** z 20 | Alien Bazaar | [TrashDrop](https://github.com/hapole0n/trashdrop), ramiona robotów, które sortują śmieci | Warszawa | 25-27.09 | Oleh Kropyva, Dmytro Verheles, Ihor Paukov, Valerii Prykhodzhenko, Vladyslav Mytrofanov |
+| udział | HackNation | [KROPKA](https://github.com/hapole0n/hacknation_2026_bydgoszcz_cebularz_team), ustala, kto opublikował adres kryptowalutowy | Bydgoszcz | 21-22.11 | solo |
+| udział | Ho Ho Hack | Agenci sklepów internetowych, którzy nie zdradzają kluczy API | Warszawa | 12.12 | z zespołem |
 
 Za każdym razem byłem kapitanem swojego zespołu. W Tampere połączyły się dwa zespoły i tam byłem kapitanem DDDS. Na HackNation kapitan miał jednoosobowy zespół i nikt nie złożył skargi.
 
@@ -112,29 +137,6 @@ Kod nie jest publiczny, bo to moja własna praca i zachowuję ją dla produktu. 
 PRIvE to koło naukowe elektroniki samochodowej i użytkowej na naszym wydziale, a ja jestem jego prezesem od października 2024 (członkiem od 2023). Prowadzę spotkania, zapraszam nowe osoby, uczę diagnostyki samochodów i organizuję wyjazdy oraz targi, na których trudno przeoczyć nasze żółte koszulki. W 2023 roku [napisał o nas wydział](https://weii.pollub.pl/aktualnosci/aktywni-studenci-w-kole-naukowym-elektroniki-samochodowej-i-uzytkowej-prive-619.html).
 
 <sub>Zdjęcia: PRIvE, WEiI Politechnika Lubelska.</sub>
-
-## Praca
-
-| Kiedy | Gdzie | Co robiłem |
-|---|---|---|
-| 10.2022 do 10.2026 | SAHIB, Lublin | w niepełnym wymiarze godzin, diagnostyka i naprawa elektroniki samochodowej |
-| lato 2026 | Toyota Auto Park, Lublin | diagnostyka i naprawa instalacji elektrycznych w samochodach, także w hybrydach |
-| lato 2025 | CRH Żagiel Auto (Škoda), Lublin | praktyka w warsztacie dealera |
-| jesień 2024 | PZL-Świdnik | praktyka, projektowanie w CATIA |
-| lato 2024 | Volvo Trucks, Kalinówka | praktyka, naprawa płytek elektronicznych w sterownikach |
-
-**Studia:** inżynierskie od 2022 do 2026 roku, a od marca 2026 magisterskie na specjalności Inżynierskie Zastosowania Informatyki w Elektrotechnice, jedne i drugie na Politechnice Lubelskiej. Praca magisterska: ramię Galaxea A1X sterowane przez VLM i przez VLA oraz porównanie obu sposobów, wspólnie z Dmytrem Verhelesem.
-
-## Z czym pracuję
-
-| | |
-|---|---|
-| Języki | Python, C, C#, Java, TypeScript, Verilog, MATLAB, LaTeX |
-| Magistrale | CAN, GMLAN, UART, SPI, Modbus RTU |
-| Płytki i narzędzia | Raspberry Pi 5, TI LaunchPad (C2000), AVR, oscyloskop, testery Launch |
-| Roboty | ramiona SO-101 i reBot, okulary Snap Spectacles, Galaxea A1X |
-| Dane i symulacje | NumPy, scikit-learn, Simulink |
-| Aplikacje i reszta | React, NestJS, PostgreSQL, Docker, GitHub Actions |
 
 ## Więcej projektów
 
