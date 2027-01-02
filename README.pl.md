@@ -150,9 +150,9 @@ Kliknięcie otwiera grupę. Ta sama lista z obrazkami, wyszukiwarką i filtrem w
 - [bcm-can-stand](https://github.com/hapole0n/bcm-can-stand): Moduł z samochodu na płycie, lampki i dwie magistrale CAN. *2 magistrale CAN na żywo, 12 lampek, 8 usterek*
 - [aes128-power-attack](https://github.com/hapole0n/aes128-power-attack): Rdzeń szyfrujący zdradza klucz przez pobór mocy. *cały klucz z 500 symulowanych śladów bez szumu (600 przy szumie 2), rdzeń z maską sprawdzony na milionie*
 - [bus-lock](https://github.com/hapole0n/bus-lock): Zamek o czterech poziomach, otwierany przez odczyt napięć. *otwarte 2400 z 2400 losowych zamków, 448 testów*
-- [npz-zmiany-skorne](https://github.com/hapole0n/npz-zmiany-skorne): Pięć typów zmian skórnych rozpoznawanych po teksturze. *43,1% na zbiorze testowym, 33,1% na nieznanym źródle*
+- [npz-zmiany-skorne](https://github.com/hapole0n/npz-zmiany-skorne): Zmiany skórne rozpoznawane po teksturze i źródle zdjęcia. *43,1% na zbiorze testowym, 33,1% na nieznanym źródle*
 - [trashdrop](https://github.com/hapole0n/trashdrop): Złącz palce w powietrzu, a ramię robota pójdzie za ręką. *4. miejsce na 20 zespołów, testy: 486*
-- [ddds](https://github.com/hapole0n/ddds): Wykrywa małe drony po dźwięku śmigieł. *2. miejsce z 16 w Rzeszowie, 2. miejsce w Tampere*
+- [ddds](https://github.com/hapole0n/ddds): Wykrywa małe drony po dźwięku śmigieł. *2. miejsce z 16 w Rzeszowie, 2. miejsce w Tampere, zadanie Counter UAS*
 
 </details>
 <details>

@@ -150,9 +150,9 @@ A click opens a group. The same list with pictures, a search field and a filter 
 - [bcm-can-stand](https://github.com/hapole0n/bcm-can-stand): A car control module on a board, lamps and two CAN buses. *2 live CAN buses, 12 lamps, 8 faults*
 - [aes128-power-attack](https://github.com/hapole0n/aes128-power-attack): A cipher core gives away its key through its power use. *whole key from 500 simulated traces without noise (600 with noise 2), masked core checked with 1 million*
 - [bus-lock](https://github.com/hapole0n/bus-lock): A lock with four levels, opened by reading voltages. *2,400 of 2,400 random locks opened, 448 tests*
-- [npz-zmiany-skorne](https://github.com/hapole0n/npz-zmiany-skorne): Five types of skin lesions told apart by texture. *43.1% on the test set, 33.1% on an unseen source*
+- [npz-zmiany-skorne](https://github.com/hapole0n/npz-zmiany-skorne): Skin lesions told apart by texture, partly by the camera. *43.1% on the test set, 33.1% on an unseen source*
 - [trashdrop](https://github.com/hapole0n/trashdrop): Pinch the air, and a robot arm follows your hand. *4th place of 20 teams, 486 tests*
-- [ddds](https://github.com/hapole0n/ddds): Finds small drones by the sound of their propellers. *2nd of 16 in Rzeszów, 2nd place in Tampere*
+- [ddds](https://github.com/hapole0n/ddds): Finds small drones by the sound of their propellers. *2nd of 16 in Rzeszów, 2nd place in Tampere, counter-UAS challenge*
 
 </details>
 <details>
