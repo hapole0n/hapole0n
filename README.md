@@ -35,9 +35,9 @@ The <!-- repo:aes128-power-attack -->[AES attack](https://github.com/hapole0n/ae
 | When | Where | What I did |
 |---|---|---|
 | 10.2022 to 10.2026 | SAHIB, Lublin | part-time, diagnostics and repair of car electronics |
-| summer 2026 | Toyota Auto Park, Lublin | diagnostics and repair of car electrics, hybrids |
+| 07.2026 to 10.2026 | Toyota Auto Park, Lublin | diagnostics and repair of car electrics, hybrids |
 | summer 2025 | CRH Żagiel Auto (Škoda), Lublin | internship in the workshop of a dealer |
-| autumn 2024 | PZL-Świdnik | internship, design work in CATIA |
+| 10.2024 to 11.2024 | PZL-Świdnik | internship, design work in CATIA |
 | summer 2024 | Volvo Trucks, Kalinówka | internship, board level repair of control units |
 
 **Studies:** first degree in engineering (inżynier, comparable to a BSc), 2022 to 2026, and since March 2026 master's studies in Engineering Applications of Computer Science in Electrical Engineering, both at Lublin University of Technology. Master's thesis: a Galaxea A1X robot arm controlled by a VLM and by a VLA, and a comparison of the two, together with Dmytro Verheles.
@@ -46,13 +46,15 @@ The <!-- repo:aes128-power-attack -->[AES attack](https://github.com/hapole0n/ae
 
 | | |
 |---|---|
-| Languages | Python, C, C#, Java, TypeScript, Verilog, MATLAB, LaTeX |
+| Languages | Python, C, C++, C#, Java, TypeScript, Verilog, MATLAB, LaTeX |
 | Buses | CAN, GMLAN, UART, SPI, Modbus RTU |
-| Boards and tools | Raspberry Pi 5, TI LaunchPad (C2000), AVR, oscilloscope, Launch testers |
+| Car diagnostics | Launch, Toyota Techstream, ODIS, Volvo Tech Tool, oscilloscope |
+| Simulink and CAD | motor models, controllers, signals, code for TI boards; parts and drawings in CATIA and Inventor |
+| Boards | Raspberry Pi 5, TI LaunchPad (C2000), AVR, soldering, board repair |
 | Robots | SO-101 and reBot arms, Snap Spectacles, Galaxea A1X |
-| Data and simulation | NumPy, scikit-learn, Simulink |
-| Web and the rest | React, NestJS, PostgreSQL, Docker, GitHub Actions |
-| Used in coursework | Autodesk Inventor, Siemens S7-1200 with TIA Portal, Vivado, Ansys Maxwell |
+| Data | NumPy, scikit-learn, OpenCV |
+| Web and the rest | React, NestJS, PostgreSQL, Linux, Docker, GitHub Actions |
+| Used in coursework | Siemens S7-1200 with TIA Portal, Vivado, Ansys Maxwell |
 
 ## Hackathons in 2026
 
@@ -69,6 +71,8 @@ The <!-- repo:aes128-power-attack -->[AES attack](https://github.com/hapole0n/ae
 | took part | Ho Ho Hack | Protection that keeps the AI agents of online shops from leaking API keys | Warsaw | 12.12 | with a team |
 
 I was the captain of my team every time. In Tampere two teams joined forces, and I was captain of the DDDS part. At HackNation the captain had a team of one and no complaints were filed.
+
+My part: in Wrocław the map, the data, code, slides and the film. In Lublin the idea, code and the talk. In Tampere the sound of the drones and the talk. At Alien Bazaar the glasses, the assembly and the tuning of the arms.
 
 <p align="center">
 <img src="assets/gallery/01_pitch.webp" width="268" alt="Rzeszów: Oleh with a microphone during the pitch">

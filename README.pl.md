@@ -35,9 +35,9 @@ W projekcie <!-- repo:aes128-power-attack -->[atak na AES](https://github.com/ha
 | Kiedy | Gdzie | Co robiłem |
 |---|---|---|
 | 10.2022 do 10.2026 | SAHIB, Lublin | w niepełnym wymiarze godzin, diagnostyka i naprawa elektroniki samochodowej |
-| lato 2026 | Toyota Auto Park, Lublin | diagnostyka i naprawa instalacji elektrycznych w samochodach, także w hybrydach |
+| 07.2026 do 10.2026 | Toyota Auto Park, Lublin | diagnostyka i naprawa instalacji elektrycznych w samochodach, także w hybrydach |
 | lato 2025 | CRH Żagiel Auto (Škoda), Lublin | praktyka w warsztacie dealera |
-| jesień 2024 | PZL-Świdnik | praktyka, projektowanie w CATIA |
+| 10.2024 do 11.2024 | PZL-Świdnik | praktyka, projektowanie w CATIA |
 | lato 2024 | Volvo Trucks, Kalinówka | praktyka, naprawa płytek elektronicznych w sterownikach |
 
 **Studia:** inżynierskie od 2022 do 2026 roku, a od marca 2026 magisterskie na specjalności Inżynierskie Zastosowania Informatyki w Elektrotechnice, jedne i drugie na Politechnice Lubelskiej. Praca magisterska: ramię Galaxea A1X sterowane przez VLM i przez VLA oraz porównanie obu sposobów, wspólnie z Dmytrem Verhelesem.
@@ -46,13 +46,15 @@ W projekcie <!-- repo:aes128-power-attack -->[atak na AES](https://github.com/ha
 
 | | |
 |---|---|
-| Języki | Python, C, C#, Java, TypeScript, Verilog, MATLAB, LaTeX |
+| Języki | Python, C, C++, C#, Java, TypeScript, Verilog, MATLAB, LaTeX |
 | Magistrale | CAN, GMLAN, UART, SPI, Modbus RTU |
-| Płytki i narzędzia | Raspberry Pi 5, TI LaunchPad (C2000), AVR, oscyloskop, testery Launch |
+| Diagnostyka samochodów | Launch, Toyota Techstream, ODIS, Volvo Tech Tool, oscyloskop |
+| Simulink i CAD | modele silników, regulatory, sygnały, kod na płytki TI; części i rysunki w CATIA i Inventorze |
+| Płytki | Raspberry Pi 5, TI LaunchPad (C2000), AVR, lutowanie, naprawa płytek |
 | Roboty | ramiona SO-101 i reBot, okulary Snap Spectacles, Galaxea A1X |
-| Dane i symulacje | NumPy, scikit-learn, Simulink |
-| Aplikacje i reszta | React, NestJS, PostgreSQL, Docker, GitHub Actions |
-| Używane na zajęciach | Autodesk Inventor, Siemens S7-1200 z TIA Portal, Vivado, Ansys Maxwell |
+| Dane | NumPy, scikit-learn, OpenCV |
+| Aplikacje i reszta | React, NestJS, PostgreSQL, Linux, Docker, GitHub Actions |
+| Używane na zajęciach | Siemens S7-1200 z TIA Portal, Vivado, Ansys Maxwell |
 
 ## Hackathony w 2026 roku
 
@@ -69,6 +71,8 @@ W projekcie <!-- repo:aes128-power-attack -->[atak na AES](https://github.com/ha
 | udział | Ho Ho Hack | Ochrona, dzięki której agenci AI sklepów internetowych nie zdradzają kluczy API | Warszawa | 12.12 | z zespołem |
 
 Za każdym razem byłem kapitanem swojego zespołu. W Tampere połączyły się dwa zespoły i tam byłem kapitanem DDDS. Na HackNation kapitan miał jednoosobowy zespół i nikt nie złożył skargi.
+
+Moja część: we Wrocławiu mapa, dane, kod, prezentacja i film. W Lublinie pomysł, kod i wystąpienie. W Tampere dźwięk dronów i wystąpienie. Na Alien Bazaar okulary, montaż i strojenie ramion.
 
 <p align="center">
 <img src="assets/gallery/01_pitch.webp" width="268" alt="Rzeszów: Oleh z mikrofonem podczas prezentacji">
