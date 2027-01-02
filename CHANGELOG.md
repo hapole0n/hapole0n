@@ -3,7 +3,7 @@
 ## 2.2.1, 2027-01-02
 - "Work" and "What I work with" come right after the cards, the mail address stands in the first lines. In the table of the hackathons "What we built" is the third column, so that a phone shows it.
 - Header: what was written in December 2026 has that date, also where the coursework before it is older (Motor lab, Bus lock, Lamp bot, Swing games). The photo of the two boards keeps November 2026, the coil June 2025.
-- Tampere: "2nd place, counter-UAS challenge", without a number of teams. DDDS: the result was shown on a radar, the map has run only with simulated nodes and drones.
+- Tampere: "2nd place, counter-UAS challenge", without a number of teams. DDDS: the result was shown on a radar, the map in Kraków had simulated nodes and drones.
 - The card of the skin lesions says that a part of the result was the camera and not the skin. A better sentence on the Polish card of Bus Lock.
 - One more row in the table of tools: programs used in coursework.
 - Simpler sentences, "first degree in engineering" instead of "engineer's degree".

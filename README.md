@@ -112,7 +112,7 @@ The capybara belongs to the team. It was in Kraków and in Wrocław, attended on
 
 <sub>spectrogram.avi: a live spectrogram of the sound. simulation.avi: a simulation of the map, the drones on it are invented.</sub>
 
-DDDS, the <!-- repo:ddds -->[Distributed Drone Detection System](https://github.com/hapole0n/ddds)<!-- /repo -->, listens for small drones that fly low. Shown live so far, on a laptop with 4 to 8 external microphones: a neural network tells the sound of a drone from the wind, a car or a generator, the system gives the direction, and the result is shown on a radar. The map has run only with simulated nodes and drones. Cheap listening posts that talk to each other without the internet are planned, not built.
+DDDS, the <!-- repo:ddds -->[Distributed Drone Detection System](https://github.com/hapole0n/ddds)<!-- /repo -->, listens for small drones that fly low. Shown live so far, on a laptop with 4 to 8 external microphones: a neural network tells the sound of a drone from the wind, a car or a generator, the system gives the direction, and the result is shown on a radar. In Kraków a map ran too, with simulated nodes and drones. Cheap listening posts that talk to each other without the internet are planned, not built.
 
 The code is not public: this is my own development and I keep it for the product. The [repository](https://github.com/hapole0n/ddds) has photos, results and a small teaching demo with code of its own. The team is Dmytro Verheles and me. We are looking for people in sound and neural networks, circuit boards and C/C++ firmware, and for investors: [mail@kropyva.com](mailto:mail@kropyva.com).
 

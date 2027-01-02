@@ -112,7 +112,7 @@ Kapibara należy do zespołu. Była w Krakowie i we Wrocławiu, wystąpiła w je
 
 <sub>spectrogram.avi: spektrogram dźwięku na żywo. simulation.avi: symulacja mapy, drony na niej są zmyślone.</sub>
 
-DDDS, czyli <!-- repo:ddds -->[Distributed Drone Detection System](https://github.com/hapole0n/ddds)<!-- /repo -->, nasłuchuje małych dronów, które latają nisko. Na żywo pokazaliśmy ten system na laptopie z 4 do 8 zewnętrznymi mikrofonami: sieć neuronowa odróżnia dźwięk drona od wiatru, samochodu i agregatu, system podaje kierunek, a wynik widać na radarze. Mapę pokazaliśmy tylko z symulowanymi węzłami i dronami. Tanie punkty nasłuchowe, które łączą się ze sobą bez internetu, są dopiero w planach.
+DDDS, czyli <!-- repo:ddds -->[Distributed Drone Detection System](https://github.com/hapole0n/ddds)<!-- /repo -->, nasłuchuje małych dronów, które latają nisko. Na żywo pokazaliśmy ten system na laptopie z 4 do 8 zewnętrznymi mikrofonami: sieć neuronowa odróżnia dźwięk drona od wiatru, samochodu i agregatu, system podaje kierunek, a wynik widać na radarze. W Krakowie działała też mapa, z symulowanymi węzłami i dronami. Tanie punkty nasłuchowe, które łączą się ze sobą bez internetu, są dopiero w planach.
 
 Kod nie jest publiczny, bo to moja własna praca i zachowuję ją dla produktu. W [repozytorium](https://github.com/hapole0n/ddds) są zdjęcia, wyniki i małe demo do nauki, które ma osobny kod. Zespół tworzymy we dwóch z Dmytrem Verhelesem. Szukamy ludzi do dźwięku i sieci neuronowych, do płytek drukowanych, do C, C++ i oprogramowania układowego, a także inwestorów: [mail@kropyva.com](mailto:mail@kropyva.com).
 
